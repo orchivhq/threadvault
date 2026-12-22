@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy &amp; Chrome Permissions — ThreadVault</title>
+  <meta name="description" content="ThreadVault runs 100% locally inside Chrome. We do not collect, store on external servers, sell, or transmit your Facebook Messenger conversations, media, or credentials." />
+  <link rel="canonical" href="https://orchivhq.github.io/threadvault/privacy/" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../assets/img/icon-128.png" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ThreadVault", "item": "https://orchivhq.github.io/threadvault/" },
+      { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://orchivhq.github.io/threadvault/privacy/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to privacy policy</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">ThreadVault</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../#capture-modes">Capture Modes</a>
+        <a href="../#formats">Export Formats</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="../help/">Help Center</a>
+        <a href="./" aria-current="page">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">ThreadVault</a>
+          <span aria-hidden="true">/</span>
+          <span>Privacy Policy</span>
+        </nav>
+        <h1>ThreadVault Privacy Policy</h1>
+        <p>ThreadVault runs 100% locally inside your browser. We do not collect, store on external servers, sell, rent, or transmit your Facebook™ Messenger conversations, attachments, credentials, or browsing history.</p>
+        <div class="doc-meta-line">
+          <span><strong>Last updated:</strong> December 22, 2026</span>
+          <span><strong>Extension:</strong> ThreadVault: Export Chats &amp; Messages to PDF for Facebook™</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="Policy sections">
+        <p class="doc-toc-title">Sections</p>
+        <ul>
+          <li><a href="#summary">1. Summary</a></li>
+          <li><a href="#local-data">2. Local Browser Processing</a></li>
+          <li><a href="#not-collected">3. Data We Do Not Collect</a></li>
+          <li><a href="#permissions">4. Chrome Permissions</a></li>
+          <li><a href="#diagnostics">5. Zero-PII Diagnostics</a></li>
+          <li><a href="#licensing">6. Optional Pro Licensing</a></li>
+          <li><a href="#contact">7. Contact</a></li>
+        </ul>
+      </aside>
+
+      <article class="doc-article">
+        <section id="summary">
+          <h2>1. Summary</h2>
+          <div class="callout-emerald">
+            <strong>Local-only architecture:</strong> Every message capture, Meta backup ZIP import, redaction, SHA-256 fingerprint, PDF generation, and Evidence Bundle export runs strictly on your own computer inside Chrome. ThreadVault has no backend server and never uploads your chats or media anywhere.
+          </div>
+        </section>
+
+        <section id="local-data">
+          <h2>2. Data processed locally in your browser</h2>
+          <p>When you explicitly use ThreadVault, the extension processes the following data strictly on your own device:</p>
+          <ul>
+            <li><strong>Live Chat Capture (<span class="code-inline">facebook.com/messages/*</span>):</strong> Reads visible message rows in the active conversation tab you ask to capture and generates your PDF, HTML, CSV, JSON, or ZIP export locally.</li>
+            <li><strong>Chat Media (<span class="code-inline">*.fbcdn.net/*</span>, <span class="code-inline">*.fbsbx.com/*</span>):</strong> When media embedding is enabled, the extension fetches displayed photos and attachments inside your browser solely to store them locally and embed them into your offline export so links do not expire.</li>
+            <li><strong>Imported Meta Backups (ZIP / JSON / HTML):</strong> Files you drop into ThreadVault Studio are parsed in browser memory and never uploaded to any remote server.</li>
+            <li><strong>Local Vault (<span class="code-inline">IndexedDB</span> &amp; <span class="code-inline">chrome.storage.local</span>):</strong> Captured and imported conversations, binary media blobs, per-thread curation preferences (stars, redactions, hidden messages, participant aliases, exhibit labels), temporary print views, and extension preferences are stored locally in your Chrome profile so you can resume reviewing or exporting later. You can delete individual chats or erase everything anytime using <strong>Clear Vault</strong> inside Studio or by uninstalling the extension.</li>
+          </ul>
+        </section>
+
+        <section id="not-collected">
+          <h2>3. Data we do not collect</h2>
+          <p>ThreadVault does not require an account, run analytics or tracking scripts, connect to advertising networks or data brokers, upload message text or media to external servers, or inspect browser tabs outside <span class="code-inline">facebook.com/messages/*</span>.</p>
+        </section>
+
+        <section id="permissions">
+          <h2>4. Chrome permissions &amp; why each is required</h2>
+          <div class="table-wrap" style="margin-top: 16px;">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Permission</th>
+                  <th scope="col">Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="mono">activeTab</th>
+                  <td>Checks whether the active tab is an open <span class="code-inline">facebook.com/messages</span> conversation when you click the toolbar icon.</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">scripting</th>
+                  <td>Injects the local capture script into an already-open <span class="code-inline">facebook.com/messages</span> tab when you click <strong>Capture This Chat</strong>, so you do not need to reload the tab after installing.</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">storage</th>
+                  <td>Stores local preferences, active Studio thread ID, and optional local Pro license activation state inside <span class="code-inline">chrome.storage.local</span>.</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">facebook.com/messages/*</th>
+                  <td>Matches <span class="code-inline">www</span>, <span class="code-inline">web</span>, and <span class="code-inline">m</span> subdomains to read visible message rows in your open chat only when initiated by you.</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">*.fbcdn.net/* &amp; *.fbsbx.com/*</th>
+                  <td>Fetches displayed chat images and file attachments locally inside your browser so they can be embedded offline inside your exported PDF, HTML, or ZIP archive.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="diagnostics">
+          <h2>5. User-initiated diagnostics &amp; bug reports</h2>
+          <p>If you click <strong>Report Issue</strong> or <strong>Save layout debug</strong>, ThreadVault generates a zero-PII diagnostic summary containing only total counts, extension version, browser summary, issue codes, and anonymized structural layout metadata.</p>
+          <p>Personal message text, participant names, filenames, profile or thread URL slugs, numeric chat IDs, inline styles, and images are scrubbed automatically. Nothing is transmitted automatically; you decide whether to inspect, copy, download, or post the report on GitHub.</p>
+        </section>
+
+        <section id="licensing">
+          <h2>6. Optional Pro licensing</h2>
+          <p>Free previews (unlimited Studio review plus up to 50 messages per export) make zero external payment or license-server requests.</p>
+          <p>If you purchase an optional ThreadVault Pro license key via Gumroad (<a href="https://threadvault.gumroad.com/l/License" target="_blank" rel="noopener">threadvault.gumroad.com/l/License</a>) and enter it inside the extension, ThreadVault sends <strong>only the license key and product identifier</strong> to Gumroad's public verification endpoint (<span class="code-inline">https://api.gumroad.com/v2/licenses/verify</span>) to confirm that the key is valid and not refunded or disputed.</p>
+          <p>Your activation status is saved locally in <span class="code-inline">chrome.storage.local</span>. When online, Studio may silently re-verify an online-activated key with Gumroad (<span class="code-inline">increment_uses_count=false</span>); if offline, your activated license continues working uninterrupted. Zero conversation text, participant names, attachments, or account details are ever sent to Gumroad or any other server.</p>
+        </section>
+
+        <section id="contact">
+          <h2>7. Contact</h2>
+          <p>For privacy questions or support requests, open an issue at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a> or consult the <a href="../help/">Help Center</a>.</p>
+          <p style="color: var(--slate); font-size: 0.875rem; margin-top: 24px;">
+            Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand-link" href="../">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+            <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+            <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+            <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+            <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../help/">Help Center</a>
+          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="../pricing.md">Pricing (.md)</a>
+          <a href="../llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

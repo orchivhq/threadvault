@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help Center &amp; User Guide — ThreadVault</title>
+  <meta name="description" content="Step-by-step guides for capturing encrypted Facebook Messenger chats, importing official Meta backup ZIPs, preparing court-ready PDF exhibits, and verifying SHA-256 bundles." />
+  <link rel="canonical" href="https://orchivhq.github.io/threadvault/help/" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../assets/img/icon-128.png" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ThreadVault", "item": "https://orchivhq.github.io/threadvault/" },
+      { "@type": "ListItem", "position": 2, "name": "Help Center", "item": "https://orchivhq.github.io/threadvault/help/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">ThreadVault</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../#capture-modes">Capture Modes</a>
+        <a href="../#formats">Export Formats</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="./" aria-current="page">Help Center</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">ThreadVault</a>
+          <span aria-hidden="true">/</span>
+          <span>Help Center</span>
+        </nav>
+        <h1>ThreadVault Help Center &amp; User Guide</h1>
+        <p>Step-by-step instructions for live encrypted capture, official Meta backup ZIP conversion, court exhibit curation, SHA-256 verification, and troubleshooting.</p>
+        <div class="doc-meta-line">
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>All processing stays local in Chrome</span>
+          <span>Updated December 22, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="On this page">
+        <p class="doc-toc-title">On this page</p>
+        <ul>
+          <li><a href="#live-capture">1. Live Encrypted Capture</a></li>
+          <li><a href="#meta-backup">2. Official Meta Backup ZIP</a></li>
+          <li><a href="#court-exhibits">3. Preparing Court Exhibits</a></li>
+          <li><a href="#verify-sha256">4. Verifying SHA-256 Bundles</a></li>
+          <li><a href="#pro-license">5. Pro License Activation</a></li>
+          <li><a href="#troubleshooting">6. Troubleshooting &amp; Support</a></li>
+        </ul>
+      </aside>
+
+      <article class="doc-article">
+        <section id="live-capture">
+          <h2>1. Capturing a live encrypted chat on facebook.com/messages</h2>
+          <p>Live capture works on both standard and end-to-end encrypted conversations directly inside Google Chrome on desktop.</p>
+          <ol>
+            <li>Open <span class="code-inline">https://www.facebook.com/messages</span> in Chrome and click the conversation you want to save.</li>
+            <li>Click the pinned <strong>ThreadVault</strong> icon in Chrome's toolbar. Confirm the popup says <strong>Chat Ready to Capture</strong>.</li>
+            <li>Optional: pick a <strong>Capture back to date</strong> cutoff if you only need messages back to a specific date, and leave <strong>Save photos &amp; media locally</strong> checked so images stay inside your export offline.</li>
+            <li>Click <strong>Capture This Chat</strong>. ThreadVault attaches a compact progress panel in the corner, scrolls upward automatically, and saves a local checkpoint every 50 messages.</li>
+            <li>Keep the Facebook tab visible while capturing. Click <strong>Pause</strong> if you need a break or <strong>Stop &amp; Save</strong> anytime to open the captured messages immediately in ThreadVault Studio.</li>
+          </ol>
+
+          <div class="callout-ice">
+            <strong>If Messenger asks for your 6-digit backup PIN:</strong> Meta locks older history in end-to-end encrypted threads until you enter your Messenger PIN. ThreadVault detects the PIN prompt and pauses automatically. Enter your PIN directly inside Facebook, wait for older messages to appear, and resume capture.
+          </div>
+
+          <figure style="margin: 24px 0 0;">
+            <img src="../assets/img/live-capture.png" alt="ThreadVault Chrome toolbar popup ready to capture a live encrypted Facebook Messenger chat" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+          </figure>
+        </section>
+
+        <section id="meta-backup">
+          <h2>2. Downloading &amp; importing an Official Meta Backup ZIP</h2>
+          <p>For multi-year threads (10,000+ messages), full-resolution videos, unplayed voice notes, or exact second-precision timestamps, download your official archive from Meta and drop it directly into ThreadVault Studio.</p>
+          <ol>
+            <li>Open Facebook on desktop and go to <strong>Settings &amp; privacy &rarr; Settings &rarr; Accounts Center</strong>.</li>
+            <li>Choose <strong>Your information and permissions &rarr; Export your information</strong> (or <strong>Download your information</strong>).</li>
+            <li>Select <strong>Messages</strong>, set the format to <strong>JSON</strong> (recommended for exact timestamps and metadata; HTML is also supported), and choose your desired date range.</li>
+            <li><strong>For end-to-end encrypted chats:</strong> Also download Meta's separate encrypted <strong>Message storage</strong> file from Accounts Center &rarr; Messages if your account uses secure storage.</li>
+            <li>Once Meta emails you the ZIP file(s), open <strong>ThreadVault Studio</strong>, click <strong>Import Meta Backup</strong>, and drop one or multiple ZIP, JSON, or HTML files at once.</li>
+          </ol>
+          <p>ThreadVault repairs Meta's garbled UTF-8 emojis and accented letters automatically, reverses Meta's newest-first JSON arrays into clean chronological order, merges split parts (<span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, encrypted storage), and removes duplicates locally in Chrome.</p>
+
+          <figure style="margin: 24px 0 0;">
+            <img src="../assets/img/meta-backup.png" alt="Raw garbled Meta JSON backup converted cleanly into readable repaired transcript in ThreadVault" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+          </figure>
+        </section>
+
+        <section id="court-exhibits">
+          <h2>3. Preparing court-ready exhibits in ThreadVault Studio</h2>
+          <p>Every conversation you capture or import opens in ThreadVault Studio, where you can curate the exact record before exporting.</p>
+          <ul>
+            <li><strong>Replace "You" with your legal name:</strong> Use the <strong>Participant Aliases</strong> inputs in the left rail to map "You" and other senders to clear legal names (for example, "Alex Rivera" and "Landlord A").</li>
+            <li><strong>Star, redact, or hide individual messages:</strong> Click <strong>Star</strong> to highlight critical admissions (and optionally filter to starred-only), <strong>Redact</strong> to replace private numbers or addresses with <span class="code-inline">[REDACTED]</span> while keeping the timestamp intact, or <strong>Hide</strong> to exclude irrelevant chatter.</li>
+            <li><strong>Set an Exhibit Label and Case Title:</strong> Open <strong>Settings</strong> in the top-right bar to customize the cover page title (for example, <span class="code-inline">EXHIBIT A</span>) and choose whether to include reactions, reply quotes, or timestamps.</li>
+            <li><strong>Export PDF vs. Print PDF:</strong> Use <strong>Export PDF</strong> for fast direct multi-volume PDF downloads (auto-splits at 1,500 messages per volume with continuous Bates IDs). Use <strong>Print PDF</strong> when your chat contains color emojis, Chinese/Japanese/Korean characters, Arabic, Hebrew, or other right-to-left scripts so Chrome renders native system fonts with repeating exhibit headers.</li>
+          </ul>
+        </section>
+
+        <section id="verify-sha256">
+          <h2>4. Verifying a SHA-256 Evidence Bundle ZIP</h2>
+          <p>Exporting the <strong>ZIP</strong> Evidence Bundle packages all six formats alongside original media files, <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>, and a standard <span class="code-inline">SHA256SUMS.txt</span> manifest. Any recipient can verify that not a single byte changed after export:</p>
+
+          <h3>macOS &amp; Linux (Terminal)</h3>
+          <pre class="code-block">cd /path/to/unzipped-evidence-bundle
+shasum -a 256 -c SHA256SUMS.txt</pre>
+          <p>Every unaltered file prints <span class="code-inline">OK</span>.</p>
+
+          <h3>Windows (PowerShell)</h3>
+          <pre class="code-block">Get-Content SHA256SUMS.txt | ForEach-Object {
+  $parts = $_ -split '  ', 2
+  $actual = (Get-FileHash $parts[1] -Algorithm SHA256).Hash.ToLower()
+  "$($parts[1]): " + ($(if ($actual -eq $parts[0]) { "OK" } else { "MISMATCH" }))
+}</pre>
+
+          <figure style="margin: 24px 0 0;">
+            <img src="../assets/img/evidence-bundle.png" alt="Evidence Bundle ZIP contents, exported court cover page, and verified shasum terminal check" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+          </figure>
+        </section>
+
+        <section id="pro-license">
+          <h2>5. Activating a ThreadVault Pro license key</h2>
+          <ol>
+            <li>Purchase a one-time ThreadVault Pro key at <a href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">threadvault.gumroad.com/l/License</a> ($19 USD, no subscription).</li>
+            <li>Copy the license key from your Gumroad receipt email.</li>
+            <li>Open <strong>ThreadVault Studio</strong>, click the <strong>Free (50 msgs)</strong> badge or <strong>Unlock Pro</strong> button, paste your key, and click <strong>Activate Pro</strong>.</li>
+          </ol>
+          <p>Once activated, the 50-message preview limit and Free Preview footer note are removed immediately. Your activated license continues working even when your computer is offline.</p>
+        </section>
+
+        <section id="troubleshooting">
+          <h2>6. Troubleshooting &amp; zero-PII bug reports</h2>
+          <h3>Live capture stopped early or shows "Open a Messenger chat"</h3>
+          <ul>
+            <li>Make sure the active tab URL starts with <span class="code-inline">facebook.com/messages</span> (not the standalone <span class="code-inline">messenger.com</span> domain unless redirected to <span class="code-inline">facebook.com/messages</span>).</li>
+            <li>Keep the Facebook tab open and visible while auto-scrolling so Chrome does not throttle scrolling timers.</li>
+            <li>If you just installed ThreadVault, click <strong>Refresh</strong> inside the popup or reload the Facebook tab once.</li>
+          </ul>
+
+          <h3>Voice notes or full videos show a poster thumbnail on live capture</h3>
+          <p>Messenger streams audio and video clips behind temporary session links that only load when played. For live capture, ThreadVault captures audio/video clips you have already loaded in the chat and saves poster thumbnails for unplayed videos. To archive full-length videos and unplayed voice messages, import an <a href="#meta-backup">Official Meta Backup ZIP</a>.</p>
+
+          <h3>Clearing all saved chats from your browser</h3>
+          <p>ThreadVault stores captured chats strictly inside your own Chrome profile. Delete individual conversations using the trash icon in Studio's left rail, or erase everything at once using <strong>Clear Vault</strong> (or by uninstalling the extension).</p>
+
+          <div class="callout-emerald">
+            <strong>Need help or spotted a Messenger layout change?</strong> Click <strong>Report Issue</strong> inside ThreadVault Popup or Studio to copy a <strong>zero-PII diagnostic summary</strong> (personal text, names, chat IDs, and images are automatically scrubbed), then paste it into our public issue tracker at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a>.
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand-link" href="../">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+            <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+            <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+            <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+            <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy/">Privacy Policy</a>
+          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="../pricing.md">Pricing (.md)</a>
+          <a href="../llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

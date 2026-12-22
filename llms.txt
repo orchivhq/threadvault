@@ -1,0 +1,21 @@
+# ThreadVault
+
+> ThreadVault is a local-only Chrome extension that exports Facebook™ Messenger conversations (including end-to-end encrypted chats and official Meta backup ZIPs) to court-ready PDF, Print PDF, searchable offline HTML, Excel-safe CSV, structured JSON, and SHA-256 verified Evidence Bundle ZIPs inside Chrome with zero server uploads.
+
+## Core Pages
+- [Home & Product Overview](https://orchivhq.github.io/threadvault/): Feature overview, Live Capture vs. Meta Backup comparison, export formats, pricing, and common questions.
+- [Help Center & User Guide](https://orchivhq.github.io/threadvault/help/): Step-by-step guides for live encrypted capture, downloading and merging Meta backup ZIPs, preparing court-ready exhibits, verifying SHA-256 checksums, and troubleshooting.
+- [Privacy Policy & Permissions](https://orchivhq.github.io/threadvault/privacy/): Full Chrome permission breakdown, local-only browser storage architecture, zero-PII diagnostic reporting, and optional Pro key verification.
+- [Structured Pricing](https://orchivhq.github.io/threadvault/pricing.md): Machine-readable Free Preview vs. ThreadVault Pro one-time pricing and limits.
+
+## Links
+- Chrome Web Store: https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg
+- ThreadVault Pro License (Gumroad): https://threadvault.gumroad.com/l/License?wanted=true
+- Public Issue Tracker: https://github.com/orchivhq/threadvault-support/issues
+
+## Key Facts
+- Privacy model: 100% local in Chrome; zero message text, participant names, media, or Facebook credentials are uploaded to any server.
+- Dual capture modes: Live browser capture on `facebook.com/messages` (including encrypted chats) and offline import of official Meta backup ZIP, JSON, encrypted message storage, and HTML archives with automatic UTF-8 emoji/accent repair.
+- Scale: Stores captured chats and binary media locally in Chrome with automatic 50-message checkpoints, multi-volume PDF splitting (1,500 messages per PDF volume with continuous Bates IDs), and disk-streamed Evidence Bundle ZIPs for 10,000+ message threads.
+- Pricing: Free preview includes full ThreadVault Studio review plus exports up to 50 messages per export (with a preview footer note). ThreadVault Pro is a $19 USD one-time license key (no subscription) for full-length exports with zero watermark.
+- Affiliation: Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc.
