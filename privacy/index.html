@@ -60,7 +60,7 @@
         <h1>ThreadVault Privacy Policy</h1>
         <p>ThreadVault runs 100% locally inside your browser. We do not collect, store on external servers, sell, rent, or transmit your Facebook™ Messenger conversations, attachments, credentials, or browsing history.</p>
         <div class="doc-meta-line">
-          <span><strong>Last updated:</strong> December 22, 2026</span>
+          <span><strong>Last updated:</strong> December 23, 2026</span>
           <span><strong>Extension:</strong> ThreadVault: Export Chats &amp; Messages to PDF for Facebook™</span>
         </div>
       </div>
@@ -106,6 +106,7 @@
 
         <section id="permissions">
           <h2>4. Chrome permissions &amp; why each is required</h2>
+          <p>ThreadVault requests <strong>zero mandatory website permissions at install time</strong>. Website access is strictly user-initiated via <span class="code-inline">activeTab</span> or granted on demand only if you choose to save chat photos locally during live capture:</p>
           <div class="table-wrap" style="margin-top: 16px;">
             <table class="ledger-table">
               <thead>
@@ -117,23 +118,19 @@
               <tbody>
                 <tr>
                   <th scope="row" class="mono">activeTab</th>
-                  <td>Checks whether the active tab is an open <span class="code-inline">facebook.com/messages</span> conversation when you click the toolbar icon.</td>
+                  <td>Grants temporary access to your active <span class="code-inline">facebook.com/messages</span> tab strictly when you click the ThreadVault toolbar icon.</td>
                 </tr>
                 <tr>
                   <th scope="row" class="mono">scripting</th>
-                  <td>Injects the local capture script into an already-open <span class="code-inline">facebook.com/messages</span> tab when you click <strong>Capture This Chat</strong>, so you do not need to reload the tab after installing.</td>
+                  <td>Injects the local capture script on demand into that active <span class="code-inline">facebook.com/messages</span> tab when you inspect or click <strong>Capture This Chat</strong>.</td>
                 </tr>
                 <tr>
                   <th scope="row" class="mono">storage</th>
                   <td>Stores local preferences, active Studio thread ID, and optional local Pro license activation state inside <span class="code-inline">chrome.storage.local</span>.</td>
                 </tr>
                 <tr>
-                  <th scope="row" class="mono">facebook.com/messages/*</th>
-                  <td>Matches <span class="code-inline">www</span>, <span class="code-inline">web</span>, and <span class="code-inline">m</span> subdomains to read visible message rows in your open chat only when initiated by you.</td>
-                </tr>
-                <tr>
-                  <th scope="row" class="mono">*.fbcdn.net/* &amp; *.fbsbx.com/*</th>
-                  <td>Fetches displayed chat images and file attachments locally inside your browser so they can be embedded offline inside your exported PDF, HTML, or ZIP archive.</td>
+                  <th scope="row" class="mono">optional_host_permissions</th>
+                  <td>Optional access to <span class="code-inline">*.fbcdn.net/*</span>, <span class="code-inline">*.fbsbx.com/*</span>, and <span class="code-inline">facebook.com/messages/*</span>, requested only at runtime if you choose to embed chat photos and files locally during live capture so links do not expire. Users converting offline Meta backup ZIPs never need to grant website permissions.</td>
                 </tr>
               </tbody>
             </table>
