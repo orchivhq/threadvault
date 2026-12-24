@@ -3,24 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ThreadVault — Export Facebook™ Messenger Chats to Court-Ready PDF</title>
-  <meta name="description" content="Export encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles locally in Chrome." />
+  <title>ThreadVault — Export Encrypted Facebook™ Messenger Chats to PDF</title>
+  <meta name="description" content="Export encrypted Facebook Messenger chats and official Meta backup ZIPs to timestamped PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles locally in Chrome." />
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/" />
   <meta name="google-site-verification" content="jfa5Q1rtEStWAKvKIN0p-WXs58hz3Ml6lWgNOm9DSLk" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="icon" type="image/png" href="./assets/img/icon-128.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="ThreadVault — Export Encrypted Messenger Chats to Court-Ready PDF" />
-  <meta property="og:description" content="Capture live conversations on facebook.com/messages or convert official Meta backup ZIPs locally inside Chrome with Bates IDs, embedded photos, and SHA-256 verification." />
+  <meta property="og:title" content="ThreadVault — Export Encrypted Messenger Chats to PDF" />
+  <meta property="og:description" content="Save live conversations on facebook.com/messages or convert official Meta backup ZIPs locally in Chrome with Bates numbers, embedded photos, and SHA-256 verification." />
   <meta property="og:url" content="https://orchivhq.github.io/threadvault/" />
   <meta property="og:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="ThreadVault — Export Encrypted Messenger Chats to Court-Ready PDF" />
-  <meta name="twitter:description" content="100% local in Chrome. Preview every message free, export up to 50 messages free, or unlock full history once for $19." />
+  <meta name="twitter:title" content="ThreadVault — Export Encrypted Messenger Chats to PDF" />
+  <meta name="twitter:description" content="Local in Chrome. Preview every message free, export up to 50 messages free, or buy a $19 one-time Pro key for full history." />
   <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
 
-  <link rel="stylesheet" href="./assets/styles.css" />
+  <link rel="stylesheet" href="./assets/home.css" />
+  <link rel="stylesheet" href="./assets/menu.css" />
+  <link rel="stylesheet" href="./assets/transition.css" />
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -79,520 +82,543 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="./">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
-          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
-          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
-          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
-          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
-        </svg>
-        <span class="brand-wordmark">ThreadVault</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#capture-modes">Capture Modes</a>
-        <a href="#formats">Export Formats</a>
-        <a href="#pricing">Pricing</a>
-        <a href="./help/">Help Center</a>
-        <a href="./privacy/">Privacy</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
-      </div>
-    </div>
-  </header>
-
   <main id="main">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <h1>Export encrypted Messenger chats to court-ready PDF.</h1>
-          <p class="hero-lead">
-            ThreadVault is a local Chrome extension that turns live Facebook™ Messenger conversations and official Meta backup ZIPs into clean, Bates-numbered PDFs, searchable offline HTML, spreadsheets, and SHA-256 verified Evidence Bundles right on your computer.
-          </p>
-
-          <div class="hero-cta-row">
-            <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
-            <a class="btn btn-secondary btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
-          </div>
-
-          <div class="hero-proof">
-            <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% local in Chrome</span>
-            <span>Preview every message free</span>
-            <span>50 messages free per export</span>
-          </div>
-        </div>
-
-        <div class="specimen-shell" aria-label="Interactive ThreadVault export preview">
-          <div class="specimen-inner">
-          <div class="specimen-tabs" role="tablist" aria-label="Inspect ThreadVault output">
-            <button type="button" class="spec-tab" role="tab" aria-selected="true" data-specimen-tab="pdf">Exhibit PDF</button>
-            <button type="button" class="spec-tab" role="tab" aria-selected="false" data-specimen-tab="live">Live Encrypted Chat</button>
-            <button type="button" class="spec-tab" role="tab" aria-selected="false" data-specimen-tab="bundle">SHA-256 ZIP Bundle</button>
-          </div>
-
-          <div class="specimen-stage" data-specimen-stage>
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="pdf">
-              <div class="exhibit-bar"></div>
-              <div class="exhibit-head">
-                <div>
-                  <div class="exhibit-title">Security Deposit Walkthrough</div>
-                  <div class="exhibit-meta">
-                    <span class="mono exhibit-code">EXHIBIT A</span>
-                    <span>Apt 4B</span>
-                    <span class="tabular">42 messages</span>
-                    <span>Minute precision</span>
-                  </div>
-                </div>
-                <span class="verified-badge">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  SHA-256 Verified
-                </span>
-              </div>
-
-              <div class="msg-row">
-                <div class="msg-top">
-                  <div class="msg-meta mono">
-                    <span>MSG-0001</span>
-                    <span>Oct 12, 2026, 9:15 AM</span>
-                  </div>
-                  <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star>Star</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
-                  </div>
-                </div>
-                <div class="msg-sender other">Landlord A</div>
-                <p class="msg-body" data-msg-body>Confirming you received the signed move-out walkthrough checklist for Apt 4B?</p>
-              </div>
-
-              <div class="msg-row is-starred">
-                <div class="msg-top">
-                  <div class="msg-meta mono">
-                    <span>MSG-0002</span>
-                    <span class="star-flag" data-star-flag>STARRED</span>
-                    <span>Oct 12, 2026, 9:24 AM</span>
-                  </div>
-                  <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="true" data-demo-star>Starred</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
-                  </div>
-                </div>
-                <div class="msg-sender">Alex Rivera (You)</div>
-                <p class="msg-body" data-msg-body>Finished cleaning the living room and took this final walkthrough photo before locking up.</p>
-                <div class="msg-photo">
-                  <img src="./assets/img/sample-walkthrough.jpg" alt="Sunlit empty apartment living room move-out walkthrough" width="96" height="54" />
-                  <div>
-                    <div class="photo-fn mono">apt4b_moveout_walkthrough.jpg</div>
-                    <div class="photo-note">Embedded offline · SHA-256 hashed</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="msg-row">
-                <div class="msg-top">
-                  <div class="msg-meta mono">
-                    <span>MSG-0003</span>
-                    <span>Oct 12, 2026, 9:33 AM</span>
-                  </div>
-                  <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star>Star</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
-                  </div>
-                </div>
-                <div class="msg-sender other">Landlord A</div>
-                <p class="msg-body" data-msg-body>Looks spotless. Full $2,400 security deposit refund will go out Friday.</p>
-              </div>
-
-              <div class="exhibit-foot mono">
-                <span><strong>SHA-256</strong> 5c2a2dedea35...27a93a8d</span>
-                <span>Try Star or Redact above</span>
-              </div>
-            </div>
-
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="live" hidden>
-              <div class="live-mock-bar">
-                <strong>Elena Vance</strong>
-                <span class="e2ee-pill">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                  End-to-end encrypted
-                </span>
-              </div>
-              <div class="live-chat-stream">
-                <div class="bubble bubble-in">Confirming you received the signed move-out walkthrough checklist for Apt 4B?</div>
-                <div class="bubble bubble-out">
-                  Finished cleaning the living room and took this final walkthrough photo before locking up.
-                  <img class="bubble-img" src="./assets/img/sample-walkthrough.jpg" alt="Apartment walkthrough photo inside Messenger" width="224" height="126" />
-                </div>
-                <div class="bubble bubble-in">Looks spotless. Full $2,400 security deposit refund will go out Friday.</div>
-              </div>
-              <div class="capture-strip">
-                <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Auto-scrolling &amp; saving local checkpoints</span>
-                <span class="mono" style="color: var(--slate);">Every 50 msgs</span>
-              </div>
-            </div>
-
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="bundle" hidden>
-              <div class="exhibit-head">
-                <div>
-                  <div class="exhibit-title mono">Apt_4B_Evidence_Bundle.zip</div>
-                  <div class="exhibit-meta">
-                    <span>Streamed directly to disk</span>
-                    <span>Zero server uploads</span>
-                  </div>
-                </div>
-                <span class="verified-badge">13/13 OK</span>
-              </div>
-              <ul class="bundle-list mono">
-                <li><span>00_VERIFICATION_CERTIFICATE.txt</span><span class="bundle-note">Chain-of-custody log</span></li>
-                <li><span>SHA256SUMS.txt</span><span class="bundle-note">Standard checksum manifest</span></li>
-                <li><span>01_Transcript_Vol_01_of_02.pdf</span><span class="bundle-note">MSG-0001–1500</span></li>
-                <li><span>01_Transcript_Vol_02_of_02.pdf</span><span class="bundle-note">MSG-1501–2200</span></li>
-                <li><span>02_Interactive_Offline_Archive.html</span><span class="bundle-note">Searchable offline viewer</span></li>
-                <li><span>03_Messages_Spreadsheet.csv</span><span class="bundle-note">Excel UTF-8 safe</span></li>
-                <li><span>04_Structured_Data.json</span><span class="bundle-note">Complete metadata</span></li>
-                <li><span>media/</span><span class="bundle-note">Original photos, PDFs, audio</span></li>
-              </ul>
-              <div class="terminal-strip mono">
-                <div>$ shasum -a 256 -c SHA256SUMS.txt</div>
-                <div class="terminal-ok">01_Transcript_Vol_01_of_02.pdf: OK</div>
-              </div>
-            </div>
-          </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="capture-modes" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Capture live encrypted threads or convert full Meta backup archives.</h2>
-          <p class="section-lead">
-            Most older export tools broke when Meta switched Messenger to end-to-end encryption. ThreadVault handles both live chats in your browser and official Meta backup files in one local workspace.
-          </p>
-        </div>
-
-        <div class="table-wrap">
-          <table class="ledger-table">
-            <thead>
-              <tr>
-                <th scope="col">Capability</th>
-                <th scope="col">Live Browser Capture</th>
-                <th scope="col">Official Meta Backup Import</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Where it works</th>
-                <td>Directly on any open <strong>facebook.com/messages</strong> tab, including end-to-end encrypted conversations.</td>
-                <td>Drop official Meta ZIP, JSON, separate encrypted Message Storage files, or HTML downloads into Studio.</td>
-              </tr>
-              <tr>
-                <th scope="row">Best used for</th>
-                <td>Fast capture of recent weeks or months, urgent disputes, or chats you need printed today.</td>
-                <td>Multi-year conversations (10,000+ messages), full-resolution videos, and unplayed voice recordings.</td>
-              </tr>
-              <tr>
-                <th scope="row">Timestamp precision</th>
-                <td>Honest <strong>minute precision</strong> matching what Messenger displays on screen (never padded with fake :00 seconds).</td>
-                <td>Exact <strong>second precision</strong> directly from Meta's original message timestamps.</td>
-              </tr>
-              <tr>
-                <th scope="row">Text &amp; duplicate cleanup</th>
-                <td>Saves local checkpoints every 50 messages with optional start-date cutoff, pause, and resume.</td>
-                <td>Repairs Meta's broken UTF-8 emojis and accented letters automatically and merges split parts with zero duplicates.</td>
-              </tr>
-              <tr>
-                <th scope="row">Photos &amp; media</th>
-                <td>Saves displayed photos, reply thumbnails, PDFs, and played audio locally inside Chrome so links do not expire.</td>
-                <td>Links original photos, videos, voice clips, and file attachments directly from your downloaded archive.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint">
-      <div class="container">
-        <div class="section-head">
-          <h2>Star key messages, redact private lines, and replace "You" with your legal name.</h2>
-          <p class="section-lead">
-            Before generating a single page, review the full conversation inside ThreadVault Studio. Every edit stays reversible until you export.
-          </p>
-        </div>
-
-        <div class="showcase-grid">
-          <div class="showcase-frame">
-            <img src="./assets/img/studio-curation.png" alt="ThreadVault Studio showing Security Deposit Walkthrough with starred message MSG-0002, full apartment photo, participant aliases, and live SHA-256 verification" width="1280" height="800" loading="lazy" />
-          </div>
-
-          <ul class="feature-ledger">
-            <li>
-              <h3>Full legal names instead of "You"</h3>
-              <p>Map any participant or your own label to full legal names (for example, "Alex Rivera" or "Landlord A") across the cover page, every message, and every exported format.</p>
-            </li>
-            <li>
-              <h3>Reversible redactions &amp; starred evidence</h3>
-              <p>Replace account numbers, phone numbers, or addresses with <span class="code-inline">[REDACTED]</span>, hide off-topic chatter, or export only starred messages with continuous Bates IDs.</p>
-            </li>
-            <li>
-              <h3>Honest provenance on every cover page</h3>
-              <p>Each export records the capture source, UTC capture and export dates, sanitized conversation link, timestamp precision, and a live SHA-256 fingerprint.</p>
-            </li>
-            <li>
-              <h3>Built for 10,000+ message threads</h3>
-              <p>Long conversations scroll smoothly in Studio and automatically split into continuous multi-volume PDFs (Volume 1 of N, Volume 2 of N) without crashing your browser.</p>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="formats" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Six export formats built for courts, mediators, and permanent offline records.</h2>
-          <p class="section-lead">
-            Generate a single format in one click, or bundle every format alongside original media files and cryptographic checksums.
-          </p>
-        </div>
-
-        <div class="formats-list">
-          <div class="format-row">
-            <div class="format-name">PDF Transcript <span class="mono format-ext">.pdf</span></div>
-            <p class="format-desc">Formatted legal cover page, running exhibit headers, continuous Bates numbers (<span class="mono">MSG-0001</span>), quoted reply context, inline photos, and SHA-256 footer. Automatically splits into volumes at 1,500 messages.</p>
-            <div class="format-best">Court filings &amp; attorney packets</div>
-          </div>
-
-          <div class="format-row">
-            <div class="format-name">Print PDF <span class="mono format-ext">Chrome Print</span></div>
-            <p class="format-desc">Native Chrome print layout preserving full color emoji, CJK, Arabic, Hebrew, and right-to-left scripts with repeating page numbers and exhibit headers.</p>
-            <div class="format-best">Emoji-heavy &amp; multilingual chats</div>
-          </div>
-
-          <div class="format-row">
-            <div class="format-name">Offline Archive <span class="mono format-ext">.html</span></div>
-            <p class="format-desc">One self-contained searchable HTML file with embedded fonts and click-to-zoom photo lightbox. Opens offline in any desktop browser without an internet connection.</p>
-            <div class="format-best">Long-term personal &amp; family backups</div>
-          </div>
-
-          <div class="format-row">
-            <div class="format-name">Spreadsheet <span class="mono format-ext">.csv</span></div>
-            <p class="format-desc">UTF-8 spreadsheet formatted safely for Microsoft Excel and Google Sheets with Bates ID, ISO timestamp, sender, message text, starred flag, and attachment filenames.</p>
-            <div class="format-best">Timeline review &amp; discovery logs</div>
-          </div>
-
-          <div class="format-row">
-            <div class="format-name">Structured Data <span class="mono format-ext">.json</span></div>
-            <p class="format-desc">Clean chronological message timeline with timestamps, participant roles, reply references, reactions, and redaction flags.</p>
-            <div class="format-best">Custom analysis &amp; archive pipelines</div>
-          </div>
-
-          <div class="format-row">
-            <div class="format-name">Evidence Bundle <span class="mono format-ext">.zip</span></div>
-            <p class="format-desc">Packages the PDF volumes, Offline HTML, CSV, JSON, original <span class="mono">media/</span> folder, <span class="mono">00_VERIFICATION_CERTIFICATE.txt</span>, and standard <span class="mono">SHA256SUMS.txt</span> manifest streamed directly to disk.</p>
-            <div class="format-best">Tamper-evident third-party handoff</div>
-          </div>
-        </div>
-
-        <div class="verify-box">
-          <div>
-            <strong>Verify any Evidence Bundle on macOS, Linux, or Windows:</strong>
-            <div style="margin-top: 4px; color: var(--slate); font-size: 0.875rem;">Unzip the bundle and confirm every file matches its SHA-256 fingerprint.</div>
-          </div>
-          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-            <code class="verify-cmd mono">$ shasum -a 256 -c SHA256SUMS.txt &nbsp;<span># OK</span></code>
-            <button type="button" class="btn btn-secondary btn-sm" data-copy-cmd="shasum -a 256 -c SHA256SUMS.txt">Copy command</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section section-tint">
-      <div class="container">
-        <div class="section-head">
-          <h2>Preview every message free. Unlock full-length exports once for $19.</h2>
-          <p class="section-lead">
-            Capture your real conversation and test every export format before spending anything. No subscription and no account required.
-          </p>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="plan-box">
-            <div class="plan-top">
-              <h3 class="plan-name">Free Preview</h3>
-              <div>
-                <span class="plan-price tabular">$0</span>
-              </div>
-            </div>
-            <p class="plan-desc">Verify your exact conversation layout, timestamps, and attachments locally before upgrading.</p>
-            <ul class="plan-list">
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Capture live encrypted chats and import Meta backup ZIPs</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Preview, search, star, redact, and alias 100% of messages in Studio</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Export up to <strong>50 messages per export</strong> across all 6 formats (includes Free Preview footer note)</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>100% local in Chrome with zero external network calls</span>
-              </li>
-            </ul>
-            <a class="btn btn-secondary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Install Free on Chrome</a>
-          </div>
-
-          <div class="plan-box plan-pro">
-            <div class="plan-top">
-              <h3 class="plan-name">ThreadVault Pro</h3>
-              <div>
-                <span class="plan-price tabular">$19</span>
-                <span class="plan-term">one-time</span>
-              </div>
-            </div>
-            <p class="plan-desc">One payment unlocks full conversation history and clean court-ready exports with zero monthly fees.</p>
-            <ul class="plan-list">
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Full conversation length</strong> across all 6 formats (tested on 10,000+ message threads)</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Zero preview watermark</strong> on cover pages, PDFs, Print PDFs, and offline HTML</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Automatic multi-volume PDFs and disk-streamed SHA-256 Evidence Bundle ZIPs</span>
-              </li>
-              <li>
-                <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Instant license key delivery via Gumroad; continues working offline once activated</span>
-              </li>
-            </ul>
-            <a class="btn btn-primary btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key — $19 Once</a>
-          </div>
-        </div>
-
-        <p class="pricing-footnote">
-          Need plain-text pricing details? View <a href="./pricing.md">pricing.md</a>. Need help choosing between live capture and a Meta backup? Read the <a href="./help/">Help Center</a>.
-        </p>
-      </div>
-    </section>
-
-    <section id="faq" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Questions people ask before exporting a chat.</h2>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>
-              <span>Does ThreadVault work on Meta's end-to-end encrypted Messenger chats?</span>
-              <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </summary>
-            <div class="faq-answer">
-              <p>Yes. Live capture reads the messages already decrypted and displayed in your open <span class="code-inline">facebook.com/messages</span> tab. If Messenger prompts for your 6-digit backup PIN to load older history, ThreadVault pauses automatically so you can enter your PIN in Facebook and continue capturing.</p>
-              <p>ThreadVault also imports official Meta encrypted "Message storage" JSON downloads and merges them with standard Meta backup ZIPs with zero duplicates.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>Does ThreadVault upload my messages, photos, or login to any server?</span>
-              <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </summary>
-            <div class="faq-answer">
-              <p>No. Every capture, Meta ZIP import, redaction, SHA-256 calculation, and PDF export runs locally inside Chrome on your computer. Your messages, photos, participant names, and Facebook session never leave your device.</p>
-              <p>The only optional external call happens if you buy and enter a ThreadVault Pro license key: Chrome sends only the license key and product ID to Gumroad's public verification endpoint. Read the full <a href="./privacy/">Privacy Policy</a>.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>Why do timestamps show minutes on live capture and seconds on Meta backups?</span>
-              <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </summary>
-            <div class="faq-answer">
-              <p>Messenger's web interface only displays timestamps down to the minute, while Meta's official downloadable backup JSON records exact millisecond timestamps. ThreadVault reports the true precision of each source on the legal cover page and never invents fake <span class="mono">:00</span> seconds on live captures.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>Can ThreadVault handle huge multi-year chats with 10,000+ messages?</span>
-              <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </summary>
-            <div class="faq-answer">
-              <p>Yes. Messages and binary photos are stored in local chunks inside Chrome, long lists stay responsive in Studio, and exports automatically split large chats into continuous Bates-numbered PDF volumes (1,500 messages per PDF volume) and disk-streamed Evidence Bundle ZIPs.</p>
-              <p>For multi-year chats with full-length videos or unplayed voice notes, importing an official Meta backup ZIP is the fastest and most complete path. See the <a href="./help/#meta-backup">Meta Backup Guide</a>.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>Can I use ThreadVault exports for court, mediation, or HR documentation?</span>
-              <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </summary>
-            <div class="faq-answer">
-              <p>ThreadVault formats transcripts with the details legal teams look for: continuous Bates IDs (<span class="mono">MSG-0001</span>), legal participant names, clear cover provenance, honest timestamp precision, quoted reply context, embedded photos, and verifiable <span class="mono">SHA256SUMS.txt</span> files. Admissibility rules vary by jurisdiction, so confirm filing requirements with your attorney or court clerk.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="closing-band">
-      <div class="container closing-inner">
-        <div>
-          <h2>Turn your Messenger history into a clean, verifiable record.</h2>
-          <p>Install ThreadVault free in Chrome, test every format on your real chat, and keep every byte on your own device.</p>
-        </div>
-        <div class="hero-cta-row" style="margin-top: 0;">
-          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
-          <a class="btn btn-on-dark btn-lg" href="./help/">Read the Help Center</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <a class="brand-link" href="./">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+    <section class="ts-window">
+      <nav class="menu" data-ts-menu aria-label="Primary">
+        <a href="./" rel="home">
+          <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
             <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
             <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
             <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
             <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
           </svg>
-          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+          ThreadVault
         </a>
+        <a href="#formats">Formats</a>
+        <a href="#pricing">Pricing</a>
+        <a href="./help/" data-ts-keep>Help</a>
+        <a href="./privacy/">Privacy</a>
+      </nav>
 
-        <div class="footer-links">
-          <a href="./help/">Help Center</a>
-          <a href="./privacy/">Privacy Policy</a>
-          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
-          <a href="./pricing.md">Pricing (.md)</a>
-          <a href="./llms.txt">llms.txt</a>
-        </div>
+      <h1 class="title">Export encrypted Messenger chats to PDF.</h1>
+
+      <p class="context">
+        Save live Facebook™ Messenger threads or official Meta backup ZIPs as timestamped, SHA-256 verified files locally in Chrome. Nothing leaves your computer.
+      </p>
+
+      <div class="action">
+        <a class="ts-button" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
       </div>
 
-      <p class="footer-legal">
-        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
-      </p>
+      <div class="work">
+        <article class="opening-sheet" aria-label="Sample exported PDF exhibit">
+          <div class="sheet-accent" aria-hidden="true"></div>
+          <div class="sheet-head">
+            <p class="sheet-title">Security Deposit Walkthrough</p>
+            <p class="sheet-sub">Sample exhibit · 42 messages · <strong>SHA-256 verified</strong></p>
+          </div>
+
+          <div class="sheet-row is-starred">
+            <p class="sheet-row-meta tabular"><strong>Jordan Miller</strong> · Oct 12, 2026, 9:24 AM · Starred</p>
+            <p class="sheet-body">Finished cleaning the living room and took this final walkthrough photo before locking up.</p>
+            <figure class="sheet-figure">
+              <img src="./assets/img/sample-walkthrough.jpg" alt="Sunlit empty apartment living room move-out walkthrough photo" width="640" height="360" />
+              <figcaption><strong class="code-text">apt4b_moveout_walkthrough.jpg</strong> (saved offline)</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="ts-flow">
+      <section class="piece-2" id="scope">
+        <h2 class="heading">Live threads and Meta backups.</h2>
+        <p class="context">
+          Older Chrome scrapers stopped working when Meta turned on end-to-end encryption and retired messenger.com. ThreadVault reads live chats on facebook.com/messages and imports official Meta backup ZIP, JSON, and HTML files inside one local workspace.
+        </p>
+
+        <dl class="records scope-strip">
+          <div class="scope-item">
+            <dt>100% local</dt>
+            <dd>Runs inside Chrome with no account, server upload, or analytics.</dd>
+          </div>
+          <div class="scope-item">
+            <dt>50 messages</dt>
+            <dd>Auto-checkpoint frequency during live scroll and free export preview limit.</dd>
+          </div>
+          <div class="scope-item">
+            <dt>1,500 per PDF</dt>
+            <dd>Automatic multi-volume splitting with continuous Bates IDs for long threads.</dd>
+          </div>
+          <div class="scope-item">
+            <dt>6 formats</dt>
+            <dd>PDF, Print PDF, offline HTML, Excel-safe CSV, JSON, and verified ZIP.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="piece-3" id="try-studio">
+        <h2 class="heading">Edit a sample exhibit first.</h2>
+
+        <div class="other hinge-wrap">
+          <div data-taste-shift="hinge" aria-hidden="true">
+            <div class="ts-scene">
+              <div class="ts-base">
+                <img src="./assets/img/ui-live.png" alt="" width="1200" height="648" loading="lazy" />
+              </div>
+              <div class="ts-top">
+                <img src="./assets/img/ui-studio.png" alt="" width="1200" height="648" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <p class="hinge-caption">
+            Scroll turns the edited ThreadVault Studio view to reveal the live encrypted Messenger tab it captured. Under reduced motion, the live capture view stays still.
+          </p>
+        </div>
+
+        <div class="work studio-box" data-studio-sample>
+          <div class="studio-bar">
+            <div>
+              <div class="studio-heading">Interactive sample: Security Deposit Walkthrough</div>
+              <div class="studio-note">Try filtering, replacing "You" with a legal name, starring, or redacting. Bates numbers and the SHA-256 hash update live.</div>
+            </div>
+            <button type="button" class="btn-quiet" data-studio-reset>Reset sample</button>
+          </div>
+
+          <div class="studio-controls">
+            <div class="control-group" role="group" aria-label="Message filter">
+              <button type="button" class="btn-quiet" data-filter="all" aria-pressed="true">All messages</button>
+              <button type="button" class="btn-quiet" data-filter="starred" aria-pressed="false">Starred only (1)</button>
+            </div>
+
+            <div class="control-group">
+              <button type="button" class="btn-quiet" data-alias-toggle aria-pressed="true">Using legal names</button>
+              <label class="alias-field">
+                <span>Your name</span>
+                <input type="text" class="alias-input" value="Jordan Miller" maxlength="40" data-alias-input />
+              </label>
+            </div>
+          </div>
+
+          <div class="studio-live-strip" aria-live="polite">
+            <span class="studio-status" data-studio-status>3 messages in export · 1 starred · 0 redacted</span>
+            <span class="studio-hash">Live SHA-256 <span class="code-text" data-studio-hash>computing...</span></span>
+          </div>
+
+          <div class="studio-rows">
+            <div class="studio-row" data-sample-row="1">
+              <div class="studio-col-meta">
+                <div class="studio-bates" data-bates>MSG-0001</div>
+                <div class="studio-time tabular">Oct 12, 2026, 9:15 AM</div>
+                <div class="studio-sender other" data-sender>Landlord A</div>
+              </div>
+              <p class="studio-text" data-body>Confirming you received the signed move-out walkthrough checklist for Apt 4B?</p>
+              <div class="studio-row-actions">
+                <button type="button" class="btn-quiet" data-row-star aria-pressed="false" aria-label="Star message 1">Star</button>
+                <button type="button" class="btn-quiet" data-row-redact aria-pressed="false" aria-label="Redact message 1">Redact</button>
+              </div>
+            </div>
+
+            <div class="studio-row is-starred" data-sample-row="2">
+              <div class="studio-col-meta">
+                <div class="studio-bates" data-bates>MSG-0002</div>
+                <div class="studio-time tabular">Oct 12, 2026, 9:24 AM</div>
+                <div class="studio-sender" data-sender>Jordan Miller</div>
+              </div>
+              <p class="studio-text" data-body>Finished cleaning the living room and took this final walkthrough photo before locking up.</p>
+              <div class="studio-row-actions">
+                <button type="button" class="btn-quiet" data-row-star aria-pressed="true" aria-label="Unstar message 2">Starred</button>
+                <button type="button" class="btn-quiet" data-row-redact aria-pressed="false" aria-label="Redact message 2">Redact</button>
+              </div>
+            </div>
+
+            <div class="studio-row" data-sample-row="3">
+              <div class="studio-col-meta">
+                <div class="studio-bates" data-bates>MSG-0003</div>
+                <div class="studio-time tabular">Oct 12, 2026, 9:33 AM</div>
+                <div class="studio-sender other" data-sender>Landlord A</div>
+              </div>
+              <p class="studio-text" data-body>Looks spotless. Full $2,400 security deposit refund will go out Friday.</p>
+              <div class="studio-row-actions">
+                <button type="button" class="btn-quiet" data-row-star aria-pressed="false" aria-label="Star message 3">Star</button>
+                <button type="button" class="btn-quiet" data-row-redact aria-pressed="false" aria-label="Redact message 3">Redact</button>
+              </div>
+            </div>
+
+            <p class="studio-empty" data-studio-empty hidden>No starred messages right now. Switch back to All messages or reset the sample.</p>
+          </div>
+        </div>
+
+        <p class="action context" style="max-inline-size: 62ch;">
+          Every edit in Studio stays reversible until export. Your changes above carry into the summary at the bottom of this page.
+        </p>
+      </section>
+
+      <section class="piece-4" id="formats">
+        <h2 class="heading">Six formats in one workspace.</h2>
+        <p class="context">
+          Download one format directly, or export a single Evidence Bundle ZIP containing every document, original media file, and standard checksum list.
+        </p>
+
+        <div class="records">
+          <div class="formats-ledger">
+            <div class="format-item">
+              <div class="format-title">PDF Transcript <span class="format-ext code-text">.pdf</span></div>
+              <p class="format-body">Cover page, exhibit headers, continuous Bates numbers (MSG-0001), quoted replies, inline photos, and SHA-256 footer. Splits automatically at 1,500 messages per volume.</p>
+              <div class="format-fit">Court filings and mediation</div>
+            </div>
+
+            <div class="format-item">
+              <div class="format-title">Print PDF <span class="format-ext">Chrome Print</span></div>
+              <p class="format-body">Uses Chrome's native print engine for full color emojis, CJK, Arabic, Hebrew, and right-to-left scripts with repeating page numbers (up to 2,000 messages per volume).</p>
+              <div class="format-fit">Multilingual and emoji chats</div>
+            </div>
+
+            <div class="format-item">
+              <div class="format-title">Offline Archive <span class="format-ext code-text">.html</span></div>
+              <p class="format-body">One self-contained searchable HTML file with embedded fonts and photo viewer. Opens in any desktop browser without an internet connection.</p>
+              <div class="format-fit">Long-term personal records</div>
+            </div>
+
+            <div class="format-item">
+              <div class="format-title">Spreadsheet <span class="format-ext code-text">.csv</span></div>
+              <p class="format-body">UTF-8 spreadsheet safe for Microsoft Excel and Google Sheets with Bates ID, ISO timestamp, sender, message text, starred flag, and attachment filenames.</p>
+              <div class="format-fit">Timeline review and logs</div>
+            </div>
+
+            <div class="format-item">
+              <div class="format-title">Structured Data <span class="format-ext code-text">.json</span></div>
+              <p class="format-body">Chronological message timeline preserving timestamps, participant roles, reply references, reactions, and redaction flags.</p>
+              <div class="format-fit">Custom archive pipelines</div>
+            </div>
+
+            <div class="format-item">
+              <div class="format-title">Evidence Bundle <span class="format-ext code-text">.zip</span></div>
+              <p class="format-body">Streams PDF volumes, offline HTML, CSV, JSON, original <span class="code-text">media/</span> files, <span class="code-text">00_VERIFICATION_CERTIFICATE.txt</span>, and <span class="code-text">SHA256SUMS.txt</span> directly to disk.</p>
+              <div class="format-fit">Tamper-evident handoff</div>
+            </div>
+          </div>
+
+          <div class="verify-bar">
+            <div class="verify-label">
+              <strong>Verify any unzipped Evidence Bundle on macOS, Linux, or Windows</strong>
+              <span>Every unchanged file reports OK against its SHA-256 checksum.</span>
+            </div>
+            <div class="verify-controls">
+              <code class="verify-cmd code-text">$ shasum -a 256 -c SHA256SUMS.txt &nbsp;<em># OK</em></code>
+              <button type="button" class="btn-quiet" data-copy-cmd="shasum -a 256 -c SHA256SUMS.txt">Copy command</button>
+              <span class="copy-feedback" role="status" aria-live="polite" data-copy-feedback></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="piece-5" id="mojibake">
+        <h2 class="heading">Repair broken emojis in JSON.</h2>
+
+        <div class="work exception-stage">
+          <div class="exception-image">
+            <img src="./assets/img/ui-meta.png" alt="ThreadVault converting garbled Meta JSON backup files into a clean chronological transcript with working French accents and emojis" width="1248" height="648" loading="lazy" />
+          </div>
+
+          <div class="repair-card">
+            <div>
+              <p class="repair-block-label">Raw official Meta JSON download</p>
+              <pre class="repair-raw code-text">{
+  "sender_name": "Chlo\u00c3\u00a9 Martin",
+  "content": "Caf\u00c3\u00a9 Paris \u00f0\u009f\u0093\u00b8",
+  "timestamp_ms": 1760275920000
+}</pre>
+            </div>
+
+            <div>
+              <p class="repair-block-label">Repaired automatically in ThreadVault Studio</p>
+              <div class="repair-clean">
+                <strong>Chloé Martin · Exact second timestamp</strong>
+                Café Paris. Merged across split files in chronological order with zero duplicates.
+              </div>
+            </div>
+
+            <div class="precision-note">
+              <strong>True timestamp precision.</strong> Messenger's web view shows minutes only, while Meta backups record exact seconds. Cover pages report true precision and never pad live captures with fake <span class="code-text">:00</span> seconds.
+            </div>
+          </div>
+        </div>
+
+        <p class="context">
+          Drop multiple split files (<span class="code-text">message_1.json</span>, <span class="code-text">message_2.json</span>) and Meta's separate encrypted Message Storage file together. ThreadVault merges them locally without uploading a byte.
+        </p>
+        <p class="other context">
+          Need step-by-step screenshots for finding Meta's encrypted Message Storage menu? See the <a href="./help/#meta-backup">Meta Backup Guide</a>.
+        </p>
+      </section>
+
+      <section class="piece-6" id="capture-modes">
+        <h2 class="heading">Live capture or backup ZIP.</h2>
+
+        <article class="work mode-panel">
+          <div class="mode-figure">
+            <img src="./assets/img/ui-live.png" alt="ThreadVault Chrome toolbar popup ready to capture an end-to-end encrypted conversation on facebook.com/messages" width="1200" height="648" loading="lazy" />
+          </div>
+          <div class="mode-body">
+            <h3>Live Browser Capture</h3>
+            <p class="mode-lead">Fastest when you need a recent conversation or urgent dispute printed today.</p>
+            <dl class="mode-specs">
+              <div class="mode-spec-row">
+                <dt>Where it runs</dt>
+                <dd>Directly on your open <span class="code-text">facebook.com/messages</span> tab, including encrypted chats.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>PIN prompts</dt>
+                <dd>Pauses automatically if Facebook asks for your 6-digit backup PIN so you can open older history and resume.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>Timestamps</dt>
+                <dd>Exact minute timestamps matching Messenger's display, with optional start-date cutoff.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>Media</dt>
+                <dd>Saves displayed photos, reply thumbnails, PDFs, and played audio locally so links do not expire.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="other mode-panel">
+          <div class="mode-figure">
+            <img src="./assets/img/ui-evidence.png" alt="Exported ThreadVault Evidence Bundle ZIP with multi-volume PDFs, offline HTML archive, and SHA256SUMS verification" width="1224" height="648" loading="lazy" />
+          </div>
+          <div class="mode-body">
+            <h3>Official Meta Backup Import</h3>
+            <p class="mode-lead">Best for multi-year threads (10,000+ messages), full videos, and unplayed voice notes.</p>
+            <dl class="mode-specs">
+              <div class="mode-spec-row">
+                <dt>Where it runs</dt>
+                <dd>Offline inside ThreadVault Studio. Drop Meta ZIP, JSON, encrypted storage, or HTML files.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>Cleanup</dt>
+                <dd>Repairs garbled UTF-8 emojis and accents, fixes newest-first order, and removes split-file duplicates.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>Timestamps</dt>
+                <dd>Exact second precision straight from Meta's original message timestamps.</dd>
+              </div>
+              <div class="mode-spec-row">
+                <dt>Media</dt>
+                <dd>Links full-resolution photos, videos, voice recordings, and documents from your downloaded ZIP.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+      </section>
+
+      <section class="piece-7" id="pricing">
+        <h2 class="heading">Preview free, or pay $19 once.</h2>
+        <p class="context">
+          Capture your real conversation and inspect every message in Studio before spending anything. No subscription and no account required.
+        </p>
+
+        <div class="work pricing-pair">
+          <div class="tier-box">
+            <div class="tier-head">
+              <h3 class="tier-name">Free Preview</h3>
+              <div><span class="tier-price">$0</span></div>
+            </div>
+            <p class="tier-summary">Verify your exact thread layout, timestamps, and embedded photos locally before buying.</p>
+            <ul class="tier-list">
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Capture live encrypted chats and import Meta backup ZIPs</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Preview, search, star, redact, and alias 100% of messages in Studio</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Export up to <strong>50 messages per export</strong> across all 6 formats (includes a Free Preview footer note)</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Zero external requests and zero install-time site permissions</span>
+              </li>
+            </ul>
+            <div class="tier-action">
+              <a class="btn-quiet" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+              <span class="tier-action-note">Free on Chrome Web Store</span>
+            </div>
+          </div>
+
+          <div class="tier-box tier-pro">
+            <div class="tier-head">
+              <h3 class="tier-name">ThreadVault Pro</h3>
+              <div><span class="tier-price">$19</span><span class="tier-term">one-time</span></div>
+            </div>
+            <p class="tier-summary">One payment covers full-length conversations and clean watermark-free exports with no recurring fee.</p>
+            <ul class="tier-list">
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Full conversation length</strong> across all 6 formats (tested on 10,000+ message threads)</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>No preview footer note</strong> on cover pages, PDFs, Print PDFs, and offline HTML</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Multi-volume PDFs (1,500 messages each) and disk-streamed SHA-256 Evidence Bundles</span>
+              </li>
+              <li>
+                <svg class="tier-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Instant key delivery via Gumroad; keeps working offline once activated</span>
+              </li>
+            </ul>
+            <div class="tier-action">
+              <a class="ts-button" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Buy Pro key</a>
+              <span class="tier-action-note">$19 USD once via Gumroad guest checkout</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="records">
+          <div class="edges-grid">
+            <div class="edge-item">
+              <h3>Zero mandatory site permissions at install</h3>
+              <p>ThreadVault uses click-triggered tab access when you press the toolbar icon, and only requests optional media host access if you save photos during live capture. Offline Meta ZIP imports need no site permissions at all.</p>
+            </div>
+            <div class="edge-item">
+              <h3>Only Pro key verification touches the network</h3>
+              <p>Free previews make zero external requests. If you activate a Pro key, Chrome sends only the license key and product ID to Gumroad's public verification endpoint. Read the <a href="./privacy/">Privacy Policy</a>.</p>
+            </div>
+            <div class="edge-item">
+              <h3>Known limit on unplayed live video and voice</h3>
+              <p>Messenger only loads audio and video streams when played. Live capture saves thumbnails for unplayed videos; use an official Meta backup ZIP when you need full-length videos and unplayed voice notes.</p>
+            </div>
+            <div class="edge-item">
+              <h3>Check local filing rules for court exhibits</h3>
+              <p>ThreadVault adds Bates numbers, participant names, cover provenance, and <span class="code-text">SHA256SUMS.txt</span> checksums, while admissibility rules vary by jurisdiction. Confirm requirements with your attorney or court clerk.</p>
+            </div>
+          </div>
+
+          <p class="pricing-links">
+            Plain-text terms: <a href="./pricing.md">pricing.md</a>. Setup walkthroughs: <a href="./help/">Help Center</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="piece-faq" id="faq">
+        <h2 class="heading">Questions before you save a chat.</h2>
+
+        <div class="records faq-ledger">
+          <details class="faq-entry" open>
+            <summary>
+              <span>Does ThreadVault work on Meta's end-to-end encrypted Messenger chats?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Yes. Live capture reads the messages already decrypted inside your open <span class="code-text">facebook.com/messages</span> tab. If Messenger asks for your 6-digit backup PIN to load older history, ThreadVault pauses automatically so you can enter your PIN in Facebook and resume.</p>
+              <p>Studio also imports Meta's separate encrypted Message Storage JSON downloads and merges them with standard Meta backup ZIPs.</p>
+            </div>
+          </details>
+
+          <details class="faq-entry">
+            <summary>
+              <span>Does ThreadVault upload my messages, photos, or login anywhere?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>No. Every capture, backup import, redaction, SHA-256 hash, and PDF export runs locally inside Chrome on your own computer. Your messages, photos, names, and Facebook session never leave your device.</p>
+            </div>
+          </details>
+
+          <details class="faq-entry">
+            <summary>
+              <span>Can ThreadVault handle multi-year threads with 10,000+ messages?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Yes. Long conversations stay responsive inside Studio and split automatically into continuous Bates-numbered PDF volumes (1,500 messages per volume) and disk-streamed Evidence Bundle ZIPs. For multi-year threads with videos or voice notes, importing an official Meta backup ZIP is the fastest path.</p>
+            </div>
+          </details>
+
+          <details class="faq-entry">
+            <summary>
+              <span>What if Facebook changes its page layout during live capture?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </summary>
+            <div class="faq-body">
+              <p>Pre-export quality checks warn you about missing timestamps, empty messages, or single-sided captures and point you to the official Meta backup ZIP workflow. You can also copy a zero-PII diagnostic summary from Studio and open an issue on GitHub.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="piece-8" id="start">
+        <aside class="work receipt-card" aria-label="Carried sample summary">
+          <p class="receipt-title">Your sample configuration</p>
+          <p class="receipt-sub">Synced from the interactive Studio sample above.</p>
+          <dl class="receipt-list">
+            <div class="receipt-row">
+              <dt>Selection</dt>
+              <dd data-receipt-scope>All sample messages (3)</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>Your label</dt>
+              <dd data-receipt-sender>Jordan Miller</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>Curation</dt>
+              <dd data-receipt-edits>1 starred, 0 redacted</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>SHA-256</dt>
+              <dd class="receipt-digest code-text" data-receipt-digest>computing...</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <h2 class="heading">Start with your own thread.</h2>
+        <p class="context">
+          Install ThreadVault free on the Chrome Web Store, test all six formats on your real conversation, and keep every byte on your own device.
+        </p>
+
+        <div class="action continue-actions">
+          <a class="ts-button" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+          <a class="continue-help" href="./help/">Read the Help Center</a>
+        </div>
+      </section>
     </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-brand" href="./">
+        <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        ThreadVault
+      </a>
+
+      <div class="footer-links">
+        <a href="./help/">Help Center</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+        <a href="./pricing.md">Pricing (.md)</a>
+        <a href="./llms.txt">llms.txt</a>
+      </div>
+    </div>
+
+    <p class="footer-legal">
+      Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+    </p>
   </footer>
 
+  <script src="./assets/menu.js" defer></script>
+  <script src="./assets/transition.js" defer></script>
   <script src="./assets/app.js" defer></script>
 </body>
 </html>
