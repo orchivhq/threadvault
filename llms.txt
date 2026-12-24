@@ -4,9 +4,19 @@
 
 ## Core Pages
 - [Home & Product Overview](https://orchivhq.github.io/threadvault/): Feature overview, Live Capture vs. Meta Backup comparison, export formats, pricing, and common questions.
+- [Guides Hub](https://orchivhq.github.io/threadvault/guides/): Step-by-step guides for Messenger exports, court exhibits, Meta JSON backups, encrypted chats, saved photos, and the free browser Emoji Fixer.
 - [Help Center & User Guide](https://orchivhq.github.io/threadvault/help/): Step-by-step guides for live encrypted capture, downloading and merging Meta backup ZIPs, preparing court-ready exhibits, verifying SHA-256 checksums, and troubleshooting.
 - [Privacy Policy & Permissions](https://orchivhq.github.io/threadvault/privacy/): Full Chrome permission breakdown, local-only browser storage architecture, zero-PII diagnostic reporting, and optional Pro key verification.
 - [Structured Pricing](https://orchivhq.github.io/threadvault/pricing.md): Machine-readable Free Preview vs. ThreadVault Pro one-time pricing and limits.
+
+## Guides
+- [Export a Facebook Messenger Chat to PDF](https://orchivhq.github.io/threadvault/guides/export-messenger-to-pdf/): Live capture vs. official Meta backup, step-by-step PDF export, cover page fields, continuous Bates IDs, and multi-volume output.
+- [Print Facebook Messages for Court](https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/): Chronological ordering, full sender names, timestamp precision, page numbers, SHA-256 verification, and non-legal-advice filing caveats.
+- [Convert Facebook message_1.json to PDF](https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/): Meta JSON export structure, split-file merging, garbled character repair, photo embedding, and PDF export.
+- [Fix Broken Emojis in Facebook JSON](https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/): Guide to repairing garbled UTF-8-as-Latin-1 emojis, accents, and non-Latin text in Meta JSON exports.
+- [Free Browser Emoji Fixer Tool](https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/#emoji-fixer): 100% client-side browser tool that repairs pasted garbled text or local message_1.json files, previews repaired messages, sender names, and timestamps, and copies or downloads the repaired JSON or text without uploading anything.
+- [Export End-to-End Encrypted Facebook Messages](https://orchivhq.github.io/threadvault/guides/export-encrypted-messenger-chats/): Live encrypted capture on facebook.com/messages (including Messenger PIN prompt handling) and import of Meta's separate encrypted Message storage export.
+- [Save Messenger Photos Before Links Expire](https://orchivhq.github.io/threadvault/guides/save-messenger-photos/): Local photo capture during live sessions and Meta backup media handling across PDF, offline HTML, and Evidence Bundle ZIP exports.
 
 ## Links
 - Chrome Web Store: https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg
@@ -16,6 +26,7 @@
 ## Key Facts
 - Privacy model: 100% local in Chrome; zero message text, participant names, media, or Facebook credentials are uploaded to any server.
 - Dual capture modes: Live browser capture on `facebook.com/messages` (including encrypted chats) and offline import of official Meta backup ZIP, JSON, encrypted message storage, and HTML archives with automatic UTF-8 emoji/accent repair.
+- Browser tools: Free client-side Emoji Fixer for pasted Facebook JSON text or local message_1.json files at https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/#emoji-fixer; no file upload or network call is required.
 - Scale: Stores captured chats and binary media locally in Chrome with automatic 50-message checkpoints, multi-volume PDF splitting (1,500 messages per PDF volume with continuous Bates IDs), and disk-streamed Evidence Bundle ZIPs for 10,000+ message threads.
 - Pricing: Free preview includes full ThreadVault Studio review plus exports up to 50 messages per export (with a preview footer note). ThreadVault Pro is a $19 USD one-time license key (no subscription) for full-length exports with zero watermark.
 - Affiliation: Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc.

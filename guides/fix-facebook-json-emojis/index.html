@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Broken Emojis in Facebook JSON (Free Tool) | ThreadVault</title>
+  <meta name="description" content="Repair broken emojis and accents in pasted text or a Facebook message_1.json file. Free browser tool runs locally; copy or download the fixed JSON." />
+  <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://orchivhq.github.io/threadvault/#organization",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "logo": "https://orchivhq.github.io/threadvault/assets/img/icon-128.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://orchivhq.github.io/threadvault/#website",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/#article",
+        "headline": "Fix broken emojis in a Facebook JSON export",
+        "description": "Repair broken emojis and accents in pasted text or a Facebook message_1.json file with a free browser tool that runs locally.",
+        "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/"
+        },
+        "isPartOf": { "@id": "https://orchivhq.github.io/threadvault/#website" }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/#howto",
+        "name": "Fix broken emojis in Facebook JSON",
+        "description": "Repair garbled UTF-8-as-Latin-1 text in pasted strings or a local message_1.json file in the browser.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Paste garbled text or load message_1.json",
+            "text": "Paste garbled Facebook text or JSON into the text box, click Load sample garbled chat to try an example, or choose a local message_1.json file."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Review the repaired preview",
+            "text": "Check the repaired messages, sender names, timestamps, accents, and emojis in the preview. The repair runs in the browser and files stay on your computer."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Copy or download the repaired file",
+            "text": "Use Copy repaired text for the cleaned JSON or text, or Download repaired .json to save a new file for import into ThreadVault."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ThreadVault", "item": "https://orchivhq.github.io/threadvault/" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://orchivhq.github.io/threadvault/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Fix broken emojis in Facebook JSON", "item": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/#emoji-fixer",
+        "name": "ThreadVault Emoji Fixer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://orchivhq.github.io/threadvault/guides/fix-facebook-json-emojis/",
+        "description": "Free browser tool that repairs garbled UTF-8-as-Latin-1 emojis and accents in pasted text or local message_1.json files without uploading them.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "isAccessibleForFree": true,
+        "featureList": [
+          "Paste garbled text or JSON",
+          "Load a sample garbled chat",
+          "Choose or drop a local message_1.json file",
+          "Copy repaired text",
+          "Download repaired JSON or text"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://orchivhq.github.io/threadvault/#software",
+        "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Google Chrome (Desktop)",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Preview",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg"
+          },
+          {
+            "@type": "Offer",
+            "name": "ThreadVault Pro (One-Time License)",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://threadvault.gumroad.com/l/License?wanted=true"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">ThreadVault</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../#capture-modes">Capture Modes</a>
+        <a href="../../#formats">Export Formats</a>
+        <a href="../../#pricing">Pricing</a>
+        <a href="../" aria-current="page">Guides</a>
+        <a href="../../help/">Help Center</a>
+        <a href="../../privacy/">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">ThreadVault</a>
+          <span aria-hidden="true">/</span>
+          <a href="../">Guides</a>
+          <span aria-hidden="true">/</span>
+          <span>Fix broken emojis</span>
+        </nav>
+        <h1>Fix broken emojis in a Facebook JSON export</h1>
+        <p>Facebook™ JSON exports often garble emojis, accents, and non-Latin names. Paste the text or load a local message_1.json file below to repair it in your browser with the same correction ThreadVault applies to Meta backups.</p>
+        <div class="doc-meta-line">
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% in-browser repair</span>
+          <span>Updated December 24, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="emoji-fixer" class="guide-tool-band" aria-labelledby="fixer-heading">
+      <div class="container">
+        <div class="guide-tool-head">
+          <h2 id="fixer-heading">Repair garbled emojis right in this browser</h2>
+          <p>Paste text or JSON, click the sample button to try a garbled chat, or drop a local <span class="code-inline">message_1.json</span> file. The repair runs on this device and matches the correction ThreadVault applies when you import a Meta backup.</p>
+        </div>
+
+        <div class="fixer-shell" data-fixer>
+          <div class="fixer-topbar">
+            <strong>Emoji Fixer</strong>
+            <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Runs locally in this tab</span>
+          </div>
+
+          <div class="fixer-grid">
+            <div class="fixer-pane" data-fixer-input-pane>
+              <label class="fixer-label" for="fixer-input">Paste garbled text or JSON</label>
+              <textarea id="fixer-input" class="fixer-textarea" data-fixer-input placeholder='{"messages":[{"sender_name":"JosÃ©","content":"CafÃ©"}]}' spellcheck="false" autocomplete="off" aria-describedby="fixer-help"></textarea>
+              <p class="fixer-help" id="fixer-help">Drop a <span class="code-inline">message_1.json</span> file on this panel or choose one below. Files stay on your computer and never leave this tab.</p>
+
+              <div class="fixer-file-row">
+                <label class="fixer-label" for="fixer-file">Choose a local message_1.json file</label>
+                <input id="fixer-file" class="fixer-file-input" type="file" accept=".json,application/json,text/plain" data-fixer-file />
+                <span class="fixer-file-name" data-fixer-file-name></span>
+              </div>
+
+              <div class="fixer-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-fixer-sample>Load sample garbled chat</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-fixer-clear>Clear</button>
+              </div>
+            </div>
+
+            <div class="fixer-pane" data-fixer-output-pane>
+              <p class="fixer-label" id="fixer-preview-label">Repaired preview</p>
+              <p class="fixer-status" data-fixer-status aria-live="polite">Paste text or choose a file to see the repaired output.</p>
+              <p class="fixer-empty" data-fixer-empty>Repaired messages, sender names, timestamps, and emojis appear here.</p>
+              <div class="fixer-preview-host" data-fixer-preview aria-labelledby="fixer-preview-label" hidden></div>
+
+              <div class="fixer-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-fixer-copy disabled>Copy repaired text</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-fixer-download disabled>Download repaired .json</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="fixer-result-cta">
+            <div>
+              <h3>Turn the repaired message_1.json into a print-ready PDF or offline archive.</h3>
+              <p>ThreadVault imports Meta's backup files in Chrome, embeds photos, repairs garbled text, and numbers every message in chronological order with clean pagination. Free preview exports up to 50 messages per export; Pro is $19 one-time.</p>
+            </div>
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add ThreadVault to Chrome</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="On this page">
+        <p class="doc-toc-title">On this page</p>
+        <ul>
+          <li><a href="#why-emojis-break">Why emojis turn to gibberish</a></li>
+          <li><a href="#repair-a-meta-file">Repair a Meta backup</a></li>
+          <li><a href="#repair-scope">What changes in the file</a></li>
+          <li><a href="#related">Related guides</a></li>
+        </ul>
+      </aside>
+
+      <article class="doc-article">
+        <p class="direct-answer">Broken emojis in Facebook JSON happen when Meta stores text so UTF-8 bytes read as Latin-1 characters. That turns a word like Café into <span class="code-inline">CafÃ©</span> and an emoji into unreadable symbols. The Emoji Fixer above decodes those strings in your browser, then lets you copy the repaired text or download a cleaned JSON file for ThreadVault.</p>
+
+        <section id="why-emojis-break">
+          <h2>Meta&#39;s JSON encoding turns accents and emojis into garbled characters</h2>
+          <p>Meta's <strong>Download your information</strong> JSON has a long-running text encoding bug, often called mojibake. Some strings are written so that the bytes of a UTF-8 character are interpreted as separate Latin-1 characters. The visible result is extra characters in place of one accent or emoji.</p>
+          <ul>
+            <li><strong>Accented letters split in two:</strong> <span class="code-inline">CafÃ©</span> should read <span class="code-inline">Café</span>, and <span class="code-inline">JosÃ©</span> should read <span class="code-inline">José</span>.</li>
+            <li><strong>Emojis turn into fragments:</strong> a single emoji can appear as a short run of symbols that starts with <span class="code-inline">ð</span> and includes unreadable characters.</li>
+            <li><strong>Non-Latin scripts garble too:</strong> Arabic, Cyrillic, and Japanese names or messages can become unreadable in the same export.</li>
+          </ul>
+          <p>Newer encrypted <strong>Message storage</strong> exports may already contain clean Unicode. The repair leaves valid Unicode strings exactly as they are, so running a clean file through the tool produces no changes.</p>
+        </section>
+
+        <section id="repair-a-meta-file">
+          <h2>Repair a downloaded Meta backup before you import it</h2>
+          <p>The tool above uses the same decoding rule ThreadVault runs on Meta backups. It reads text in your browser, so the conversation never leaves your device.</p>
+          <ol class="guide-steps">
+            <li>
+              <strong>Load your text or file.</strong>
+              Paste garbled strings or JSON into the input box, click <strong>Load sample garbled chat</strong> to try an example, or choose a local <span class="code-inline">message_1.json</span> file. Dragging a file onto the input panel works too.
+            </li>
+            <li>
+              <strong>Check the repaired preview.</strong>
+              The preview lists readable messages with sender names, timestamps, accents, and emojis restored. For message files, the preview shows the latest messages in chronological order.
+            </li>
+            <li>
+              <strong>Copy or download the result.</strong>
+              Use <strong>Copy repaired text</strong> for the cleaned JSON or text, or <strong>Download repaired .json</strong> to save a new file. Import that file or the original into ThreadVault Studio to build a numbered PDF or offline archive.
+            </li>
+          </ol>
+          <div class="callout-ice">
+            <strong>Skip the manual step inside ThreadVault.</strong> When you drop a Meta backup ZIP or JSON into <a href="../convert-facebook-json-to-pdf/">ThreadVault Studio</a>, the same repair runs automatically and is paired with chronological sorting, split-file merging, and media embedding.
+          </div>
+        </section>
+
+        <section id="repair-scope">
+          <h2>The repair decodes garbled strings and leaves the file structure untouched</h2>
+          <p>The fix applies the same rule as ThreadVault's Meta backup import: it decodes garbled string values and leaves everything else untouched.</p>
+          <ul>
+            <li><strong>Repaired:</strong> message text, sender names, participant names, titles, reactions, and other string values that contain garbled UTF-8-as-Latin-1 text.</li>
+            <li><strong>Unchanged:</strong> timestamps, message order, attachment paths, numeric fields, and the JSON structure. The downloaded JSON keeps the original file order even though the preview sorts messages for reading.</li>
+            <li><strong>Passed through:</strong> valid Unicode text and plain ASCII pass through without changes, so running an already clean export will not alter its wording.</li>
+          </ul>
+          <p>The tool repairs a file; it does not fetch missing photos or rebuild a damaged archive. If the original JSON is cut off, paste the complete file or use the original Meta download again.</p>
+        </section>
+
+        <section id="related">
+          <h2>Related guides</h2>
+          <ul class="related-guides">
+            <li><a href="../convert-facebook-json-to-pdf/"><span>Convert Facebook message_1.json to PDF</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../export-messenger-to-pdf/"><span>Export a Facebook™ Messenger chat to PDF</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../print-facebook-messages-for-court/"><span>Print Facebook messages for court</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../save-messenger-photos/"><span>Save Facebook Messenger photos before the links expire</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <section class="closing-band">
+      <div class="container closing-inner">
+        <div>
+          <h2>Turn the repaired JSON into a clean, verifiable transcript.</h2>
+          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+        </div>
+        <div class="hero-cta-row" style="margin-top: 0;">
+          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand-link" href="../../">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+            <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+            <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+            <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+            <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../../">Home</a>
+          <a href="../">Guides</a>
+          <a href="../../help/">Help Center</a>
+          <a href="../../privacy/">Privacy Policy</a>
+          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="../../pricing.md">Pricing (.md)</a>
+          <a href="../../llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../assets/emoji-fixer.js" defer></script>
+</body>
+</html>

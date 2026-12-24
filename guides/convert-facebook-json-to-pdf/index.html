@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Convert Facebook message_1.json to PDF | ThreadVault</title>
+  <meta name="description" content="Convert Facebook message_1.json to PDF locally. Import Meta's JSON backup, repair garbled emojis, merge split files, and keep photos with the transcript." />
+  <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://orchivhq.github.io/threadvault/#organization",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "logo": "https://orchivhq.github.io/threadvault/assets/img/icon-128.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://orchivhq.github.io/threadvault/#website",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/#article",
+        "headline": "Convert Facebook message_1.json to PDF",
+        "description": "Convert Facebook message_1.json to PDF locally. Import Meta's JSON backup, repair garbled emojis, merge split files, and keep photos with the transcript.",
+        "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/"
+        },
+        "isPartOf": { "@id": "https://orchivhq.github.io/threadvault/#website" }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/#howto",
+        "name": "Convert Facebook message_1.json to PDF",
+        "description": "Download Meta's JSON export, import message_1.json into ThreadVault Studio, review the repaired transcript, and export a timestamped PDF.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Download your Meta archive as JSON",
+            "text": "Open Accounts Center, choose Your information and permissions, then Export your information. Select Messages, choose JSON, pick your date range, and download the ZIP Meta emails to you."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Find message_1.json and any split parts",
+            "text": "Unzip the archive and look inside your_facebook_activity/messages/inbox for a folder per conversation. Each thread may be split across message_1.json, message_2.json, and later parts. Keep the original ZIP unmodified."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Import the JSON into ThreadVault Studio",
+            "text": "Open ThreadVault Studio, click Import Meta Backup, and drop message_1.json, all split parts, or the whole ZIP. ThreadVault parses the files locally, repairs garbled characters, reverses the newest-first order, and merges split parts without duplicates."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Review and export the PDF",
+            "text": "Set participant aliases, star or redact messages, and add an exhibit label in Settings. Choose Export PDF for direct multi-volume downloads, or Print PDF for color emojis, non-Latin scripts, and repeating page numbers."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "Keep the JSON with the PDF",
+            "text": "Store the original message_1.json files alongside the exported PDF and cover page. Use the Evidence Bundle ZIP when you also want the verification certificate and SHA256SUMS.txt manifest."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ThreadVault", "item": "https://orchivhq.github.io/threadvault/" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://orchivhq.github.io/threadvault/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Convert Facebook message_1.json to PDF", "item": "https://orchivhq.github.io/threadvault/guides/convert-facebook-json-to-pdf/" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://orchivhq.github.io/threadvault/#software",
+        "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Google Chrome (Desktop)",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Preview",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg"
+          },
+          {
+            "@type": "Offer",
+            "name": "ThreadVault Pro (One-Time License)",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://threadvault.gumroad.com/l/License?wanted=true"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">ThreadVault</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../#capture-modes">Capture Modes</a>
+        <a href="../../#formats">Export Formats</a>
+        <a href="../../#pricing">Pricing</a>
+        <a href="../" aria-current="page">Guides</a>
+        <a href="../../help/">Help Center</a>
+        <a href="../../privacy/">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">ThreadVault</a>
+          <span aria-hidden="true">/</span>
+          <a href="../">Guides</a>
+          <span aria-hidden="true">/</span>
+          <span>message_1.json to PDF</span>
+        </nav>
+        <h1>Convert Facebook message_1.json to PDF</h1>
+        <p>Meta stores each Messenger conversation in files named message_1.json, message_2.json, and so on. ThreadVault reads those files on your computer and turns them into a chronological, timestamped PDF.</p>
+        <div class="doc-meta-line">
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Imported files stay in Chrome</span>
+          <span>Updated December 24, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="On this page">
+        <p class="doc-toc-title">On this page</p>
+        <ul>
+          <li><a href="#find-the-file">Find message_1.json</a></li>
+          <li><a href="#json-vs-pdf">JSON compared with PDF</a></li>
+          <li><a href="#common-problems">Export quirks fixed on import</a></li>
+          <li><a href="#convert-steps">Convert to PDF</a></li>
+          <li><a href="#related">Related guides</a></li>
+        </ul>
+      </aside>
+
+      <article class="doc-article">
+        <p class="direct-answer">To convert <span class="code-inline">message_1.json</span> to PDF, open ThreadVault Studio, click Import Meta Backup, and drop the JSON file or the ZIP that contains it. ThreadVault parses the file in your browser, repairs garbled Meta text, reverses the newest-first message list into chronological order, and exports a timestamped PDF. The file never leaves your computer.</p>
+
+        <section id="find-the-file">
+          <h2>Find message_1.json inside your Meta download</h2>
+          <p>Meta's <strong>Download your information</strong> archive is a ZIP file. When you request Messages in JSON format, the conversation folders sit inside a path that looks like this:</p>
+          <pre class="code-block">your_facebook_activity/
+  messages/
+    inbox/
+      &lt;conversation_name&gt;_&lt;id&gt;/
+        message_1.json
+        message_2.json
+        photos/
+          ...</pre>
+          <p>Longer conversations are split across numbered files. A thread folder may also contain photos, GIFs, audio, or video attachments referenced by the JSON. If your account uses end-to-end encrypted chats, Meta can place those in a separate encrypted <strong>Message storage</strong> download from Accounts Center &gt; Messages.</p>
+          <p>You can drop a single <span class="code-inline">message_1.json</span> file into ThreadVault, or drop every part and the entire ZIP together so the thread merges correctly. Keep the original ZIP unmodified as your source record.</p>
+        </section>
+
+        <section id="json-vs-pdf">
+          <h2>The PDF turns raw JSON fields into numbered, readable exhibits</h2>
+          <p>The JSON file is structured data for an archive. The PDF is a reading copy with stable page numbers and message IDs for people.</p>
+          <div class="table-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Field</th>
+                  <th scope="col">In message_1.json</th>
+                  <th scope="col">In the ThreadVault PDF</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Message text</th>
+                  <td>Raw JSON strings, sometimes with garbled UTF-8 characters.</td>
+                  <td>Repaired readable text with emojis, accents, and non-Latin characters restored.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Time</th>
+                  <td>Meta's timestamp in milliseconds.</td>
+                  <td>Formatted timestamp showing exact second precision; the cover page records the source and timestamp precision.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sender</th>
+                  <td>The sender name stored in each message object.</td>
+                  <td>Your chosen participant alias or full legal name across every message.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Order</th>
+                  <td>Newest message first.</td>
+                  <td>Chronological order from oldest to newest.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Photos</th>
+                  <td>Relative file references in the archive.</td>
+                  <td>Embedded inline with the message they belong to.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Identifier</th>
+                  <td>No human-readable message numbers.</td>
+                  <td>Continuous Bates IDs such as <span class="mono">MSG-0001</span> and <span class="mono">MSG-0002</span>.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Provenance</th>
+                  <td>Metadata fields scattered through the file.</td>
+                  <td>Cover page with source type, UTC capture and export dates, sanitized link, timestamp precision, and SHA-256 fingerprint.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="common-problems">
+          <h2>Four export quirks ThreadVault fixes on import</h2>
+          <p>Four issues show up in Meta JSON exports, and ThreadVault handles them during import.</p>
+          <ul>
+            <li><strong>Garbled characters.</strong> Some Meta exports store text so UTF-8 bytes read as Latin-1 characters. An accented word can turn into two characters such as <span class="code-inline">CafÃ©</span>, and an emoji turns into unreadable symbols. ThreadVault repairs those strings automatically. To preview or repair one file before importing it, use the <a href="../fix-facebook-json-emojis/">free browser Emoji Fixer</a>.</li>
+            <li><strong>Reversed order.</strong> Meta lists the newest message first. ThreadVault reverses the array into chronological order for the transcript.</li>
+            <li><strong>Split files.</strong> Long threads arrive as <span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, and additional parts, plus a separate encrypted Message storage export when secure storage is on. ThreadVault merges the parts and removes duplicates.</li>
+            <li><strong>Temporary photo links.</strong> If you open the JSON later, the referenced image paths only work with the downloaded archive files. ThreadVault links original photos, videos, voice clips, and file attachments from your downloaded archive into the export.</li>
+          </ul>
+        </section>
+
+        <section id="convert-steps">
+          <h2>Convert message_1.json to PDF in Chrome</h2>
+          <ol class="guide-steps">
+            <li>
+              <strong>Download your Meta archive as JSON.</strong>
+              Open Facebook on desktop and go to Settings &amp; privacy, then Settings, then Accounts Center. Choose <strong>Your information and permissions &gt; Export your information</strong> (or <strong>Download your information</strong>), select <strong>Messages</strong>, choose <strong>JSON</strong>, pick your date range, and download the ZIP Meta emails to you.
+            </li>
+            <li>
+              <strong>Find message_1.json and any split parts.</strong>
+              Unzip the archive and look inside <span class="code-inline">your_facebook_activity/messages/inbox</span> for a folder per conversation. Each thread may be split across <span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, and later parts. Keep the original ZIP unmodified.
+            </li>
+            <li>
+              <strong>Import the JSON into ThreadVault Studio.</strong>
+              Open ThreadVault Studio, click <strong>Import Meta Backup</strong>, and drop <span class="code-inline">message_1.json</span>, all split parts, or the whole ZIP. ThreadVault parses the files locally, repairs garbled characters, reverses the newest-first order, and merges split parts without duplicates. If Messenger used encrypted storage, add Meta's separate <strong>Message storage</strong> file to the same drop.
+            </li>
+            <li>
+              <strong>Review and export the PDF.</strong>
+              Set participant aliases, star or redact messages, and add an exhibit label in Settings. Choose <strong>Export PDF</strong> for direct multi-volume downloads (1,500 messages per volume with continuous Bates IDs), or <strong>Print PDF</strong> for color emojis, non-Latin scripts, and repeating page numbers using Chrome's native print layout.
+            </li>
+            <li>
+              <strong>Keep the JSON with the PDF.</strong>
+              Store the original <span class="code-inline">message_1.json</span> files alongside the exported PDF and cover page. Use the Evidence Bundle ZIP when you also want the verification certificate and <span class="code-inline">SHA256SUMS.txt</span> manifest.
+            </li>
+          </ol>
+
+          <div class="guide-cta-box">
+            <div>
+              <h3>Try the conversion on your own file before paying.</h3>
+              <p>Preview every message in Studio free and export up to 50 messages per export. ThreadVault Pro is a $19 one-time key for full-length PDFs with no preview footer.</p>
+            </div>
+            <div class="guide-cta-actions">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+              <a class="btn btn-secondary" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="related">
+          <h2>Related guides</h2>
+          <ul class="related-guides">
+            <li><a href="../export-messenger-to-pdf/"><span>Export a Facebook™ Messenger chat to PDF</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../print-facebook-messages-for-court/"><span>Print Facebook messages for court</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../fix-facebook-json-emojis/"><span>Fix broken emojis in Facebook JSON</span><span class="related-arrow" aria-hidden="true">Open tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../export-encrypted-messenger-chats/"><span>Export end-to-end encrypted Facebook messages</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../save-messenger-photos/"><span>Save Facebook Messenger photos before the links expire</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <section class="closing-band">
+      <div class="container closing-inner">
+        <div>
+          <h2>Turn raw Meta JSON into a readable, verifiable PDF.</h2>
+          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+        </div>
+        <div class="hero-cta-row" style="margin-top: 0;">
+          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand-link" href="../../">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+            <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+            <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+            <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+            <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../../">Home</a>
+          <a href="../">Guides</a>
+          <a href="../../help/">Help Center</a>
+          <a href="../../privacy/">Privacy Policy</a>
+          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="../../pricing.md">Pricing (.md)</a>
+          <a href="../../llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

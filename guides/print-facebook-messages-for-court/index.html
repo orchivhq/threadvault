@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Print Facebook™ Messages for Court | ThreadVault</title>
+  <meta name="description" content="Prepare a chronological Facebook Messenger transcript for court with full sender names, page numbers, timestamp precision, and a SHA-256 verification record." />
+  <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://orchivhq.github.io/threadvault/#organization",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "logo": "https://orchivhq.github.io/threadvault/assets/img/icon-128.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://orchivhq.github.io/threadvault/#website",
+        "name": "ThreadVault",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/#article",
+        "headline": "Print Facebook messages for court",
+        "description": "Prepare a chronological Facebook Messenger transcript for court with full sender names, page numbers, timestamp precision, and a SHA-256 verification record.",
+        "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/"
+        },
+        "isPartOf": { "@id": "https://orchivhq.github.io/threadvault/#website" }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/#howto",
+        "name": "Print Facebook messages for court",
+        "description": "Preserve the original Meta archive, load the conversation in ThreadVault Studio, map sender names, curate the record, and export a numbered, verifiable PDF exhibit.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Download and preserve the original Meta archive",
+            "text": "Open Accounts Center, choose Your information and permissions, then Export your information. Select Messages, choose JSON, and set the date range. For encrypted threads, also download the separate Message storage file from Accounts Center. Keep the original ZIP unmodified and note the download date."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Load the conversation",
+            "text": "Open ThreadVault Studio, click Import Meta Backup, and drop the ZIP, JSON, or HTML files to merge split parts without duplicates. Or capture an open thread from the ThreadVault toolbar popup."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Map full legal names",
+            "text": "Use Participant Aliases to replace You with your full legal name and label the other participants consistently across the cover page and every message."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Curate the record",
+            "text": "Star key messages, redact private numbers or addresses while keeping the timestamp, and hide off-topic chatter. Open Settings to set the exhibit label, case title, and whether to include reactions, reply quotes, or timestamps. Changes stay reversible until export."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "Export and check the printout",
+            "text": "Choose Export PDF for direct multi-volume files with continuous Bates IDs, or Print PDF for color emojis, non-Latin scripts, repeating page numbers, and Chrome's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 6,
+            "name": "Package and verify the exhibit",
+            "text": "Export the Evidence Bundle ZIP to keep the PDF volumes with the offline HTML, CSV, JSON, original media, verification certificate, and SHA256SUMS.txt manifest. Run the checksum command before filing and store the original Meta archive with the bundle."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ThreadVault", "item": "https://orchivhq.github.io/threadvault/" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://orchivhq.github.io/threadvault/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Print Facebook messages for court", "item": "https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://orchivhq.github.io/threadvault/#software",
+        "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Google Chrome (Desktop)",
+        "url": "https://orchivhq.github.io/threadvault/",
+        "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Preview",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg"
+          },
+          {
+            "@type": "Offer",
+            "name": "ThreadVault Pro (One-Time License)",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://threadvault.gumroad.com/l/License?wanted=true"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+          <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+          <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+          <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">ThreadVault</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../#capture-modes">Capture Modes</a>
+        <a href="../../#formats">Export Formats</a>
+        <a href="../../#pricing">Pricing</a>
+        <a href="../" aria-current="page">Guides</a>
+        <a href="../../help/">Help Center</a>
+        <a href="../../privacy/">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">ThreadVault</a>
+          <span aria-hidden="true">/</span>
+          <a href="../">Guides</a>
+          <span aria-hidden="true">/</span>
+          <span>Court exhibits</span>
+        </nav>
+        <h1>Print Facebook messages for court</h1>
+        <p>Build a chronological printout with full sender names, honest timestamps, page numbers, and a SHA-256 verification record. This guide covers formatting and record keeping, not legal advice.</p>
+        <div class="doc-meta-line">
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Runs locally in Chrome</span>
+          <span>Updated December 24, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="On this page">
+        <p class="doc-toc-title">On this page</p>
+        <ul>
+          <li><a href="#court-checklist">Exhibit checklist</a></li>
+          <li><a href="#meta-vs-live">Meta backup or live capture</a></li>
+          <li><a href="#print-steps">Prepare the exhibit</a></li>
+          <li><a href="#verification-record">SHA-256 checks</a></li>
+          <li><a href="#court-rules">Filing rules</a></li>
+          <li><a href="#related">Related guides</a></li>
+        </ul>
+      </aside>
+
+      <article class="doc-article">
+        <p class="direct-answer">To print Facebook messages for court, import the conversation from a live chat or official Meta backup, replace “You” with your full legal name, export a chronological PDF with timestamps and continuous Bates IDs, and keep the unmodified Meta download with the printout. Courts set their own exhibit and authentication rules, so confirm filing requirements with your attorney or court clerk.</p>
+
+        <section id="court-checklist">
+          <h2>A court exhibit needs ordered messages, full names, timestamps, and a verifiable source record</h2>
+          <p>A transcript is easier to cite when a reader can follow the order of events, tell who wrote each message, and check the file against the original export. Use this checklist before you save the final PDF.</p>
+          <div class="table-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Exhibit detail</th>
+                  <th scope="col">What to prepare</th>
+                  <th scope="col">How ThreadVault supports it</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Chronological order</th>
+                  <td>Messages run from the first entry to the last with no gaps between pages or volumes.</td>
+                  <td>Reverses Meta's newest-first JSON message list into chronological order and merges split parts without duplicates.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Full sender names</th>
+                  <td>Every message names its sender. Replace “You,” nicknames, and partial labels with names you can identify in a filing.</td>
+                  <td>Participant Aliases map your chosen names across the cover page, every message, and every export format.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Timestamp precision</th>
+                  <td>Each timestamp reflects what the source actually records, with no invented seconds.</td>
+                  <td>Meta backups show exact second precision from Meta's timestamps. Live capture shows minute precision matching Messenger and records that precision on the cover page.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Page and message numbers</th>
+                  <td>Continuous identifiers let an attorney, clerk, or judge cite one message or page without ambiguity.</td>
+                  <td>Continuous Bates IDs (<span class="mono">MSG-0001</span>, <span class="mono">MSG-0002</span>) run across messages and volumes. Print PDF adds repeating page numbers and exhibit headers.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cover page</th>
+                  <td>Exhibit label, case or matter title, capture source, capture and export dates, and timestamp precision.</td>
+                  <td>Settings accepts an exhibit label and case title. Each export records the source, UTC capture and export dates, sanitized conversation link, timestamp precision, and a live SHA-256 fingerprint.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Photos and replies</th>
+                  <td>Photos appear inline with the messages they belong to, and quoted replies keep their context.</td>
+                  <td>Photos are embedded inline. Reply quotes, reactions, and timestamps can be included or left out of the export in Settings.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Integrity record</th>
+                  <td>A checksum manifest and certificate that let a recipient verify the files have not changed since export.</td>
+                  <td>The Evidence Bundle ZIP includes <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>, <span class="code-inline">SHA256SUMS.txt</span>, and a SHA-256 fingerprint on the cover page.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout-ice">
+            <strong>Keep the original source file.</strong> Treat the unmodified Meta ZIP or JSON as the source record and the PDF as a formatted copy for reading and filing. Store both together, and note when and how you downloaded the archive.
+          </div>
+        </section>
+
+        <section id="meta-vs-live">
+          <h2>A Meta backup preserves exact seconds; live capture preserves what is on screen</h2>
+          <p>ThreadVault can print both sources, and they do not carry the same metadata. The cover page states which source produced the PDF and how precise its timestamps are.</p>
+          <div class="table-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Evidence detail</th>
+                  <th scope="col">Official Meta backup import</th>
+                  <th scope="col">Live browser capture</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Original source</th>
+                  <td>Meta's downloaded ZIP or JSON, including the original message timestamps and archive media.</td>
+                  <td>The conversation rendered in your open <span class="code-inline">facebook.com/messages</span> tab.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Timestamp precision</th>
+                  <td>Exact seconds from Meta's original message timestamps.</td>
+                  <td>Minute precision matching what Messenger displays. ThreadVault never pads captures with fake <span class="mono">:00</span> seconds.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Photos and media</th>
+                  <td>Original photos, videos, voice clips, and files from your downloaded archive, including unplayed voice notes.</td>
+                  <td>Displayed photos, reply thumbnails, PDFs, and audio you have played. Unplayed videos show poster thumbnails.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Encrypted threads</th>
+                  <td>Merge Meta's separate encrypted Message storage JSON with the standard backup.</td>
+                  <td>Capture an end-to-end encrypted thread after entering your Messenger PIN in Facebook when prompted. ThreadVault pauses automatically while you enter it.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Best for</th>
+                  <td>Multi-year threads, full-resolution videos, unplayed voice notes, and a filing where exact seconds matter.</td>
+                  <td>Recent threads, urgent deadlines, and a conversation you need printed today.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="print-steps">
+          <h2>Prepare and print the exhibit in ThreadVault</h2>
+          <ol class="guide-steps">
+            <li>
+              <strong>Download and preserve the original Meta archive.</strong>
+              Open Facebook on desktop and go to Settings &amp; privacy &gt; Settings &gt; Accounts Center. Choose <strong>Your information and permissions &gt; Export your information</strong> (or <strong>Download your information</strong>), select <strong>Messages</strong>, choose <strong>JSON</strong>, and set the date range. For encrypted threads, also download the separate encrypted <strong>Message storage</strong> file from Accounts Center &gt; Messages. Keep the original ZIP unmodified and note the download date.
+            </li>
+            <li>
+              <strong>Load the conversation.</strong>
+              Open ThreadVault Studio, click <strong>Import Meta Backup</strong>, and drop the ZIP, JSON, or HTML files at once to merge split parts without duplicates. Or capture an open thread from the ThreadVault toolbar popup with the capture-back date you need.
+            </li>
+            <li>
+              <strong>Map full legal names.</strong>
+              Use <strong>Participant Aliases</strong> to replace “You” with your full legal name and label every other participant the same way across the cover page and every message.
+            </li>
+            <li>
+              <strong>Curate the record.</strong>
+              Star key messages (and optionally export only starred messages with continuous Bates IDs), redact phone numbers or account numbers to <span class="code-inline">[REDACTED]</span> while keeping the timestamp, and hide off-topic chatter. Open Settings to set the exhibit label, case title, and whether to include reactions, reply quotes, or timestamps. Changes remain reversible until export.
+            </li>
+            <li>
+              <strong>Export and check the printout.</strong>
+              Choose <strong>Export PDF</strong> for direct multi-volume files that split at 1,500 messages per volume with continuous Bates IDs. Choose <strong>Print PDF</strong> for color emojis, Chinese, Japanese, Korean, Arabic, Hebrew, right-to-left scripts, and repeating page numbers using Chrome's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages.
+            </li>
+            <li>
+              <strong>Package and verify the exhibit.</strong>
+              Export the Evidence Bundle ZIP to keep the PDF volumes with the offline HTML, CSV, JSON, original media, <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>, and <span class="code-inline">SHA256SUMS.txt</span>. Run the checksum command before filing and store the original Meta archive with the bundle.
+            </li>
+          </ol>
+
+          <div class="guide-cta-box">
+            <div>
+              <h3>Test the exhibit layout before your filing deadline.</h3>
+              <p>Preview every message in Studio free and export up to 50 messages per export to check the cover page, headers, and numbering. Pro is a $19 one-time key for full-length exhibits.</p>
+            </div>
+            <div class="guide-cta-actions">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+              <a class="btn btn-secondary" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="verification-record">
+          <h2>SHA-256 verifies the exported files; keep the original archive for authenticity</h2>
+          <p>The Evidence Bundle ZIP includes <span class="code-inline">SHA256SUMS.txt</span>, a standard checksum manifest for the files in the bundle, alongside <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>. The PDF cover page carries a SHA-256 fingerprint as well. Any recipient can confirm that the files they received match the files ThreadVault exported.</p>
+          <pre class="code-block">cd /path/to/unzipped-evidence-bundle
+shasum -a 256 -c SHA256SUMS.txt</pre>
+          <p>Every unaltered file prints <span class="code-inline">OK</span>. The <a href="../../help/#verify-sha256">Help Center</a> includes the equivalent Windows PowerShell command.</p>
+          <p>A checksum confirms the exported files have not changed since export. Authenticity and completeness depend on the original Meta archive and how you obtained it. Keep that archive, note when and how you downloaded it, and ask your attorney how to authenticate the exhibit in your case.</p>
+        </section>
+
+        <section id="court-rules">
+          <h2>Filing rules vary by court</h2>
+          <p>ThreadVault does not guarantee admissibility. Authentication, hearsay, redaction, page size, file naming, and exhibit labeling rules vary by jurisdiction and by judge. Ask your attorney or court clerk about local requirements before you file, and follow any specific instructions they give you for exhibits or electronic submissions.</p>
+        </section>
+
+        <section id="related">
+          <h2>Related guides</h2>
+          <ul class="related-guides">
+            <li><a href="../export-messenger-to-pdf/"><span>Export a Facebook™ Messenger chat to PDF</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../convert-facebook-json-to-pdf/"><span>Convert Facebook message_1.json to PDF</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../fix-facebook-json-emojis/"><span>Fix broken emojis in Facebook JSON</span><span class="related-arrow" aria-hidden="true">Open tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../export-encrypted-messenger-chats/"><span>Export end-to-end encrypted Facebook messages</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+            <li><a href="../save-messenger-photos/"><span>Save Facebook Messenger photos before the links expire</span><span class="related-arrow" aria-hidden="true">Read guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <section class="closing-band">
+      <div class="container closing-inner">
+        <div>
+          <h2>Turn your Messenger history into a clean, verifiable exhibit.</h2>
+          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+        </div>
+        <div class="hero-cta-row" style="margin-top: 0;">
+          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand-link" href="../../">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+            <rect x="0" y="0" width="128" height="128" rx="24" fill="#1838F0"/>
+            <rect x="28" y="28" width="72" height="72" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+            <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="8"/>
+            <rect x="48" y="48" width="32" height="32" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-wordmark" style="font-size: 0.9375rem;">ThreadVault</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../../">Home</a>
+          <a href="../">Guides</a>
+          <a href="../../help/">Help Center</a>
+          <a href="../../privacy/">Privacy Policy</a>
+          <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="../../pricing.md">Pricing (.md)</a>
+          <a href="../../llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
