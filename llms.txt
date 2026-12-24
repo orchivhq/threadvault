@@ -6,7 +6,7 @@
 - [Home & Product Overview](https://orchivhq.github.io/threadvault/): Feature overview, Live Capture vs. Meta Backup comparison, export formats, pricing, and common questions.
 - [Guides Hub](https://orchivhq.github.io/threadvault/guides/): Step-by-step guides for Messenger exports, court exhibits, Meta JSON backups, encrypted chats, saved photos, and the free browser Emoji Fixer.
 - [Help Center & User Guide](https://orchivhq.github.io/threadvault/help/): Step-by-step guides for live encrypted capture, downloading and merging Meta backup ZIPs, preparing court-ready exhibits, verifying SHA-256 checksums, and troubleshooting.
-- [Privacy Policy & Permissions](https://orchivhq.github.io/threadvault/privacy/): Full Chrome permission breakdown, local-only browser storage architecture, zero-PII diagnostic reporting, and optional Pro key verification.
+- [Privacy Policy & Permissions](https://orchivhq.github.io/threadvault/privacy/): Full browser permission breakdown (Microsoft Edge & Google Chrome), local-only browser storage architecture, zero-PII diagnostic reporting, and optional Pro key verification.
 - [Structured Pricing](https://orchivhq.github.io/threadvault/pricing.md): Machine-readable Free Preview vs. ThreadVault Pro one-time pricing and limits.
 
 ## Guides

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy &amp; Chrome Permissions — ThreadVault</title>
-  <meta name="description" content="ThreadVault runs 100% locally inside Chrome. We do not collect, store on external servers, sell, or transmit your Facebook Messenger conversations, media, or credentials." />
+  <title>Privacy Policy &amp; Browser Permissions | ThreadVault</title>
+  <meta name="description" content="ThreadVault runs 100% locally inside your browser (Microsoft Edge and Google Chrome). We do not collect, store on external servers, sell, or transmit your Facebook Messenger conversations, media, or credentials." />
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/privacy/" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../assets/img/icon-128.png" />
@@ -61,8 +61,8 @@
         <h1>ThreadVault Privacy Policy</h1>
         <p>ThreadVault runs 100% locally inside your browser. We do not collect, store on external servers, sell, rent, or transmit your Facebook™ Messenger conversations, attachments, credentials, or browsing history.</p>
         <div class="doc-meta-line">
-          <span><strong>Last updated:</strong> December 23, 2026</span>
-          <span><strong>Extension:</strong> ThreadVault: Export Chats &amp; Messages to PDF for Facebook™</span>
+          <span><strong>Last updated:</strong> December 24, 2026</span>
+          <span><strong>Extension:</strong> ThreadVault (Microsoft Edge &amp; Google Chrome)</span>
         </div>
       </div>
     </section>
@@ -74,7 +74,7 @@
           <li><a href="#summary">1. Summary</a></li>
           <li><a href="#local-data">2. Local Browser Processing</a></li>
           <li><a href="#not-collected">3. Data We Do Not Collect</a></li>
-          <li><a href="#permissions">4. Chrome Permissions</a></li>
+          <li><a href="#permissions">4. Browser Permissions</a></li>
           <li><a href="#diagnostics">5. Zero-PII Diagnostics</a></li>
           <li><a href="#licensing">6. Optional Pro Licensing</a></li>
           <li><a href="#contact">7. Contact</a></li>
@@ -85,7 +85,7 @@
         <section id="summary">
           <h2>1. Summary</h2>
           <div class="callout-emerald">
-            <strong>Local-only architecture:</strong> Every message capture, Meta backup ZIP import, redaction, SHA-256 fingerprint, PDF generation, and Evidence Bundle export runs strictly on your own computer inside Chrome. ThreadVault has no backend server and never uploads your chats or media anywhere.
+            <strong>Local-only architecture:</strong> Every message capture, Meta backup ZIP import, redaction, SHA-256 fingerprint, PDF generation, and Evidence Bundle export runs strictly on your own computer inside your browser (Microsoft Edge or Google Chrome). ThreadVault has no backend server and never uploads your chats or media anywhere.
           </div>
         </section>
 
@@ -96,7 +96,7 @@
             <li><strong>Live Chat Capture (<span class="code-inline">facebook.com/messages/*</span>):</strong> Reads visible message rows in the active conversation tab you ask to capture and generates your PDF, HTML, CSV, JSON, or ZIP export locally.</li>
             <li><strong>Chat Media (<span class="code-inline">*.fbcdn.net/*</span>, <span class="code-inline">*.fbsbx.com/*</span>):</strong> When media embedding is enabled, the extension fetches displayed photos and attachments inside your browser solely to store them locally and embed them into your offline export so links do not expire.</li>
             <li><strong>Imported Meta Backups (ZIP / JSON / HTML):</strong> Files you drop into ThreadVault Studio are parsed in browser memory and never uploaded to any remote server.</li>
-            <li><strong>Local Vault (<span class="code-inline">IndexedDB</span> &amp; <span class="code-inline">chrome.storage.local</span>):</strong> Captured and imported conversations, binary media blobs, per-thread curation preferences (stars, redactions, hidden messages, participant aliases, exhibit labels), temporary print views, and extension preferences are stored locally in your Chrome profile so you can resume reviewing or exporting later. You can delete individual chats or erase everything anytime using <strong>Clear Vault</strong> inside Studio or by uninstalling the extension.</li>
+            <li><strong>Local Vault (<span class="code-inline">IndexedDB</span> &amp; local extension storage):</strong> Captured and imported conversations, binary media blobs, per-thread curation preferences (stars, redactions, hidden messages, participant aliases, exhibit labels), temporary print views, and extension preferences are stored locally in your browser profile so you can resume reviewing or exporting later. You can delete individual chats or erase everything anytime using <strong>Clear Vault</strong> inside Studio or by uninstalling the extension.</li>
           </ul>
         </section>
 
@@ -106,8 +106,8 @@
         </section>
 
         <section id="permissions">
-          <h2>4. Chrome permissions &amp; why each is required</h2>
-          <p>ThreadVault requests <strong>zero mandatory website permissions at install time</strong>. Website access is strictly user-initiated via <span class="code-inline">activeTab</span> or granted on demand only if you choose to save chat photos locally during live capture:</p>
+          <h2>4. Browser permissions &amp; why each is required</h2>
+          <p>ThreadVault requests <strong>zero mandatory website permissions at install time</strong> in Microsoft Edge and Google Chrome. Website access is strictly user-initiated via <span class="code-inline">activeTab</span> or granted on demand only if you choose to save chat photos locally during live capture:</p>
           <div class="table-wrap" style="margin-top: 16px;">
             <table class="ledger-table">
               <thead>
@@ -127,11 +127,11 @@
                 </tr>
                 <tr>
                   <th scope="row" class="mono">storage</th>
-                  <td>Stores local preferences, active Studio thread ID, and optional local Pro license activation state inside <span class="code-inline">chrome.storage.local</span>.</td>
+                  <td>Stores local preferences, active Studio thread ID, and optional local Pro license activation state inside your browser's local extension storage.</td>
                 </tr>
                 <tr>
                   <th scope="row" class="mono">optional_host_permissions</th>
-                  <td>Optional access to <span class="code-inline">*.fbcdn.net/*</span>, <span class="code-inline">*.fbsbx.com/*</span>, and <span class="code-inline">facebook.com/messages/*</span>, requested only at runtime if you choose to embed chat photos and files locally during live capture so links do not expire. Users converting offline Meta backup ZIPs never need to grant website permissions.</td>
+                  <td>Optional access to Facebook media hosts (<span class="code-inline">*.fbcdn.net/*</span>, <span class="code-inline">*.fbsbx.com/*</span>) and optional message tab scopes, requested only at runtime if you choose to embed chat photos and files locally during live capture so links do not expire. Users converting offline Meta backup ZIPs never need to grant website permissions.</td>
                 </tr>
               </tbody>
             </table>
@@ -148,7 +148,7 @@
           <h2>6. Optional Pro licensing</h2>
           <p>Free previews (unlimited Studio review plus up to 50 messages per export) make zero external payment or license-server requests.</p>
           <p>If you purchase an optional ThreadVault Pro license key via Gumroad (<a href="https://threadvault.gumroad.com/l/License" target="_blank" rel="noopener">threadvault.gumroad.com/l/License</a>) and enter it inside the extension, ThreadVault sends <strong>only the license key and product identifier</strong> to Gumroad's public verification endpoint (<span class="code-inline">https://api.gumroad.com/v2/licenses/verify</span>) to confirm that the key is valid and not refunded or disputed.</p>
-          <p>Your activation status is saved locally in <span class="code-inline">chrome.storage.local</span>. When online, Studio may silently re-verify an online-activated key with Gumroad (<span class="code-inline">increment_uses_count=false</span>); if offline, your activated license continues working uninterrupted. Zero conversation text, participant names, attachments, or account details are ever sent to Gumroad or any other server.</p>
+          <p>Your activation status is saved locally in your browser's extension storage. When online, Studio may silently re-verify an online-activated key with Gumroad (<span class="code-inline">increment_uses_count=false</span>); if offline, your activated license continues working uninterrupted. Zero conversation text, participant names, attachments, or account details are ever sent to Gumroad or any other server.</p>
         </section>
 
         <section id="contact">
