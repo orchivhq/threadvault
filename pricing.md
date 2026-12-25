@@ -1,7 +1,7 @@
 # Pricing — ThreadVault
 
-Last updated: December 22, 2026
-Product: ThreadVault: Export Chats & Messages to PDF for Facebook™ (Chrome Extension)
+Last updated: December 25, 2026
+Product: ThreadVault: Export Chats & Messages to PDF for Facebook™ (Chrome and Microsoft Edge Extension)
 Website: https://orchivhq.github.io/threadvault/
 Checkout: https://threadvault.gumroad.com/l/License?wanted=true
 
@@ -11,7 +11,7 @@ Checkout: https://threadvault.gumroad.com/l/License?wanted=true
 - Studio preview limit: Unlimited — preview, search, filter, star, redact, hide, and alias every message in full before deciding to upgrade
 - Capture & import: Live encrypted capture on facebook.com/messages and offline Meta backup ZIP / JSON / HTML import with emoji repair
 - Formats included: PDF, Print PDF, Offline Interactive HTML, Excel-safe CSV, Structured JSON, SHA-256 Evidence Bundle ZIP
-- Privacy: 100% local in Chrome; zero external requests
+- Privacy: 100% local in Chrome or Microsoft Edge; zero external requests
 
 ## ThreadVault Pro
 - Price: $19 USD one-time purchase (no recurring subscription)

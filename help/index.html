@@ -61,8 +61,8 @@
         <h1>ThreadVault Help Center &amp; User Guide</h1>
         <p>Step-by-step instructions for live encrypted capture, official Meta backup ZIP conversion, court exhibit curation, SHA-256 verification, and troubleshooting.</p>
         <div class="doc-meta-line">
-          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>All processing stays local in Chrome</span>
-          <span>Updated December 24, 2026</span>
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>All processing stays local in Chrome or Microsoft Edge</span>
+          <span>Updated December 25, 2026</span>
         </div>
       </div>
     </section>
@@ -87,10 +87,10 @@
 
         <section id="live-capture">
           <h2>1. Capturing a live encrypted chat on facebook.com/messages</h2>
-          <p>Live capture works on both standard and end-to-end encrypted conversations directly inside Google Chrome on desktop.</p>
+          <p>Live capture works on both standard and end-to-end encrypted conversations directly inside Google Chrome or Microsoft Edge on desktop.</p>
           <ol>
-            <li>Open <span class="code-inline">https://www.facebook.com/messages</span> in Chrome and click the conversation you want to save.</li>
-            <li>Click the pinned <strong>ThreadVault</strong> icon in Chrome's toolbar. Confirm the popup says <strong>Chat Ready to Capture</strong>.</li>
+            <li>Open <span class="code-inline">https://www.facebook.com/messages</span> in Chrome or Microsoft Edge and click the conversation you want to save.</li>
+            <li>Click the pinned <strong>ThreadVault</strong> icon in your browser's toolbar. Confirm the popup says <strong>Chat Ready to Capture</strong>.</li>
             <li>Optional: pick a <strong>Capture back to date</strong> cutoff if you only need messages back to a specific date, and leave <strong>Save photos &amp; media locally</strong> checked so images stay inside your export offline.</li>
             <li>Click <strong>Capture This Chat</strong>. ThreadVault attaches a compact progress panel in the corner, scrolls upward automatically, and saves a local checkpoint every 50 messages.</li>
             <li>Keep the Facebook tab visible while capturing. Click <strong>Pause</strong> if you need a break or <strong>Stop &amp; Save</strong> anytime to open the captured messages immediately in ThreadVault Studio.</li>
@@ -101,7 +101,7 @@
           </div>
 
           <figure style="margin: 24px 0 0;">
-            <img src="../assets/img/live-capture.png" alt="ThreadVault Chrome toolbar popup ready to capture a live encrypted Facebook Messenger chat" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+            <img src="../assets/img/live-capture.png" alt="ThreadVault browser toolbar popup ready to capture a live encrypted Facebook Messenger chat" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
           </figure>
         </section>
 
@@ -115,7 +115,7 @@
             <li><strong>For end-to-end encrypted chats:</strong> Also download Meta's separate encrypted <strong>Message storage</strong> file from Accounts Center &rarr; Messages if your account uses secure storage.</li>
             <li>Once Meta emails you the ZIP file(s), open <strong>ThreadVault Studio</strong>, click <strong>Import Meta Backup</strong>, and drop one or multiple ZIP, JSON, or HTML files at once.</li>
           </ol>
-          <p>ThreadVault repairs Meta's garbled UTF-8 emojis and accented letters automatically, reverses Meta's newest-first JSON arrays into clean chronological order, merges split parts (<span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, encrypted storage), and removes duplicates locally in Chrome.</p>
+          <p>ThreadVault repairs Meta's garbled UTF-8 emojis and accented letters automatically, reverses Meta's newest-first JSON arrays into clean chronological order, merges split parts (<span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, encrypted storage), and removes duplicates locally in your browser.</p>
 
           <figure style="margin: 24px 0 0;">
             <img src="../assets/img/meta-backup.png" alt="Raw garbled Meta JSON backup converted cleanly into readable repaired transcript in ThreadVault" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
@@ -129,7 +129,7 @@
             <li><strong>Replace "You" with your legal name:</strong> Use the <strong>Participant Aliases</strong> inputs in the left rail to map "You" and other senders to clear legal names (for example, "Alex Rivera" and "Landlord A").</li>
             <li><strong>Star, redact, or hide individual messages:</strong> Click <strong>Star</strong> to highlight critical admissions (and optionally filter to starred-only), <strong>Redact</strong> to replace private numbers or addresses with <span class="code-inline">[REDACTED]</span> while keeping the timestamp intact, or <strong>Hide</strong> to exclude irrelevant chatter.</li>
             <li><strong>Set an Exhibit Label and Case Title:</strong> Open <strong>Settings</strong> in the top-right bar to customize the cover page title (for example, <span class="code-inline">EXHIBIT A</span>) and choose whether to include reactions, reply quotes, or timestamps.</li>
-            <li><strong>Export PDF vs. Print PDF:</strong> Use <strong>Export PDF</strong> for fast direct multi-volume PDF downloads (auto-splits at 1,500 messages per volume with continuous Bates IDs). Use <strong>Print PDF</strong> when your chat contains color emojis, Chinese/Japanese/Korean characters, Arabic, Hebrew, or other right-to-left scripts so Chrome renders native system fonts with repeating exhibit headers.</li>
+            <li><strong>Export PDF vs. Print PDF:</strong> Use <strong>Export PDF</strong> for fast direct multi-volume PDF downloads (auto-splits at 1,500 messages per volume with continuous Bates IDs). Use <strong>Print PDF</strong> when your chat contains color emojis, Chinese/Japanese/Korean characters, Arabic, Hebrew, or other right-to-left scripts so your browser renders native system fonts with repeating exhibit headers.</li>
           </ul>
         </section>
 
@@ -169,7 +169,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
           <h3>Live capture stopped early or shows "Open a Messenger chat"</h3>
           <ul>
             <li>Make sure the active tab URL starts with <span class="code-inline">facebook.com/messages</span> (not the standalone <span class="code-inline">messenger.com</span> domain unless redirected to <span class="code-inline">facebook.com/messages</span>).</li>
-            <li>Keep the Facebook tab open and visible while auto-scrolling so Chrome does not throttle scrolling timers.</li>
+            <li>Keep the Facebook tab open and visible while auto-scrolling so your browser does not throttle scrolling timers.</li>
             <li>If you just installed ThreadVault, click <strong>Refresh</strong> inside the popup or reload the Facebook tab once.</li>
           </ul>
 
@@ -177,7 +177,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
           <p>Messenger streams audio and video clips behind temporary session links that only load when played. For live capture, ThreadVault captures audio/video clips you have already loaded in the chat and saves poster thumbnails for unplayed videos. To archive full-length videos and unplayed voice messages, import an <a href="#meta-backup">Official Meta Backup ZIP</a>.</p>
 
           <h3>Clearing all saved chats from your browser</h3>
-          <p>ThreadVault stores captured chats strictly inside your own Chrome profile. Delete individual conversations using the trash icon in Studio's left rail, or erase everything at once using <strong>Clear Vault</strong> (or by uninstalling the extension).</p>
+          <p>ThreadVault stores captured chats strictly inside your own browser profile. Delete individual conversations using the trash icon in Studio's left rail, or erase everything at once using <strong>Clear Vault</strong> (or by uninstalling the extension).</p>
 
           <div class="callout-emerald">
             <strong>Need help or spotted a Messenger layout change?</strong> Click <strong>Report Issue</strong> inside ThreadVault Popup or Studio to copy a <strong>zero-PII diagnostic summary</strong> (personal text, names, chat IDs, and images are automatically scrubbed), then paste it into our public issue tracker at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a>.
@@ -185,6 +185,20 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
         </section>
       </article>
     </div>
+
+    <section class="closing-band">
+      <div class="container closing-inner">
+        <div>
+          <h2>Turn a captured chat or Meta backup into a clean record.</h2>
+          <p>Install ThreadVault free in Chrome or Microsoft Edge and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+        </div>
+        <div class="hero-cta-row" style="margin-top: 0;">
+          <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

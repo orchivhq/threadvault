@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Export Encrypted Facebook™ Messenger Chats | ThreadVault</title>
-  <meta name="description" content="Export end-to-end encrypted Facebook Messenger chats from an open facebook.com/messages tab or Meta's separate Message storage download. Local in Chrome." />
+  <meta name="description" content="Export end-to-end encrypted Facebook Messenger chats from an open facebook.com/messages tab or Meta's separate Message storage download. Local in Chrome or Microsoft Edge." />
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/export-encrypted-messenger-chats/" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
@@ -34,7 +34,7 @@
         "description": "Export end-to-end encrypted Facebook Messenger chats from an open facebook.com/messages tab or Meta's separate Message storage download.",
         "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
         "datePublished": "2026-12-24",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-25",
         "inLanguage": "en",
         "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
         "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
@@ -48,19 +48,19 @@
         "@type": "HowTo",
         "@id": "https://orchivhq.github.io/threadvault/guides/export-encrypted-messenger-chats/#howto",
         "name": "Capture an end-to-end encrypted Messenger chat",
-        "description": "Open an encrypted conversation on facebook.com/messages, capture it locally in Chrome, and export a timestamped PDF or archive.",
+        "description": "Open an encrypted conversation on facebook.com/messages, capture it locally in Chrome or Microsoft Edge, and export a timestamped PDF or archive.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
             "name": "Open the encrypted conversation",
-            "text": "Open https://www.facebook.com/messages in desktop Chrome and choose the conversation. If Messenger asks for your 6-digit backup PIN, enter it directly in Facebook so older history appears."
+            "text": "Open https://www.facebook.com/messages in desktop Chrome or Microsoft Edge and choose the conversation. If Messenger asks for your 6-digit backup PIN, enter it directly in Facebook so older history appears."
           },
           {
             "@type": "HowToStep",
             "position": 2,
             "name": "Start capture from the ThreadVault popup",
-            "text": "Click the ThreadVault icon in Chrome's toolbar and confirm the popup says Chat Ready to Capture. Set an optional capture-back date and leave Save photos and media locally checked."
+            "text": "Click the ThreadVault icon in your browser's toolbar and confirm the popup says Chat Ready to Capture. Set an optional capture-back date and leave Save photos and media locally checked."
           },
           {
             "@type": "HowToStep",
@@ -89,10 +89,16 @@
         "@id": "https://orchivhq.github.io/threadvault/#software",
         "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Google Chrome (Desktop)",
+        "operatingSystem": "Google Chrome (Desktop), Microsoft Edge (Desktop)",
+        "browserRequirements": "Requires Google Chrome or Microsoft Edge on desktop",
+        "softwareVersion": "1.1.2",
         "url": "https://orchivhq.github.io/threadvault/",
         "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
-        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+          "https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo"
+        ],
+        "description": "Local-only browser extension for Chrome and Microsoft Edge that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
         "offers": [
           {
             "@type": "Offer",
@@ -157,10 +163,10 @@
           <span>Encrypted chats</span>
         </nav>
         <h1>Export end-to-end encrypted Facebook Messenger messages</h1>
-        <p>Capture an encrypted thread from the conversation open in your browser, or import Meta's separate Message storage download. ThreadVault handles both paths on your computer in Chrome.</p>
+        <p>Capture an encrypted thread from the conversation open in your browser, or import Meta's separate Message storage download. ThreadVault handles both paths on your computer in Chrome or Microsoft Edge.</p>
         <div class="doc-meta-line">
-          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% local in Chrome</span>
-          <span>Updated December 24, 2026</span>
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% local in Chrome or Microsoft Edge</span>
+          <span>Updated December 25, 2026</span>
         </div>
       </div>
     </section>
@@ -178,7 +184,7 @@
       </aside>
 
       <article class="doc-article">
-        <p class="direct-answer">To export an end-to-end encrypted Facebook™ Messenger chat, capture the open conversation on <span class="code-inline">facebook.com/messages</span> with ThreadVault after entering your Messenger PIN inside Facebook, or download Meta's separate Message storage file from Accounts Center and import it into ThreadVault Studio. ThreadVault reads what Messenger displays in the open tab or the JSON Meta exports, then keeps capture and export local in Chrome.</p>
+        <p class="direct-answer">To export an end-to-end encrypted Facebook™ Messenger chat, capture the open conversation on <span class="code-inline">facebook.com/messages</span> with ThreadVault after entering your Messenger PIN inside Facebook, or download Meta's separate Message storage file from Accounts Center and import it into ThreadVault Studio. ThreadVault reads what Messenger displays in the open tab or the JSON Meta exports, then keeps capture and export local in Chrome or Microsoft Edge.</p>
 
         <section id="two-paths">
           <h2>Live capture and Meta's Message storage export cover encrypted threads</h2>
@@ -195,7 +201,7 @@
               <tbody>
                 <tr>
                   <th scope="row">Starting point</th>
-                  <td>The encrypted conversation open in desktop Chrome.</td>
+                  <td>The encrypted conversation open in desktop Chrome or Microsoft Edge.</td>
                   <td>Meta's separate Message storage download from Accounts Center.</td>
                 </tr>
                 <tr>
@@ -228,11 +234,11 @@
           <ol class="guide-steps">
             <li>
               <strong>Open the encrypted conversation.</strong>
-              Open <span class="code-inline">https://www.facebook.com/messages</span> in desktop Chrome and choose the conversation. If Messenger asks for your 6-digit backup PIN, enter it directly in Facebook so older history appears.
+              Open <span class="code-inline">https://www.facebook.com/messages</span> in desktop Chrome or Microsoft Edge and choose the conversation. If Messenger asks for your 6-digit backup PIN, enter it directly in Facebook so older history appears.
             </li>
             <li>
               <strong>Start capture from the ThreadVault popup.</strong>
-              Click the ThreadVault icon in Chrome's toolbar and confirm the popup says <strong>Chat Ready to Capture</strong>. Set an optional <strong>Capture back to date</strong> cutoff and leave <strong>Save photos &amp; media locally</strong> checked.
+              Click the ThreadVault icon in your browser's toolbar and confirm the popup says <strong>Chat Ready to Capture</strong>. Set an optional <strong>Capture back to date</strong> cutoff and leave <strong>Save photos &amp; media locally</strong> checked.
             </li>
             <li>
               <strong>Scroll, pause, or save.</strong>
@@ -251,6 +257,7 @@
             </div>
             <div class="guide-cta-actions">
               <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+              <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
               <a class="btn btn-secondary" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
             </div>
           </div>
@@ -285,7 +292,7 @@
             <li><strong>Timestamp honesty.</strong> Live capture records the minute shown by Messenger and never pads it with invented seconds. A Meta backup carries exact seconds from Meta's timestamps.</li>
             <li><strong>Media limits on live capture.</strong> Photos displayed in the chat, reply thumbnails, PDFs, and audio you have played are stored locally. An unplayed video or voice note can show only a poster thumbnail; import the official Meta backup when you need the original file.</li>
             <li><strong>Source limits.</strong> ThreadVault exports only the messages your account can see and the files you download from Meta. If an older message is still hidden behind your PIN, enter the PIN in Facebook before capturing. If Meta's export omits a conversation, ThreadVault cannot retrieve it.</li>
-            <li><strong>Local processing.</strong> Capture, import, repair, redaction, hashing, and export run inside Chrome. The only optional network request is Pro license key verification with Gumroad when you activate or re-verify a key; no chat text or media is sent. See the <a href="../../privacy/">Privacy Policy</a>.</li>
+            <li><strong>Local processing.</strong> Capture, import, repair, redaction, hashing, and export run inside your browser. The only optional network request is Pro license key verification with Gumroad when you activate or re-verify a key; no chat text or media is sent. See the <a href="../../privacy/">Privacy Policy</a>.</li>
           </ul>
         </section>
 
@@ -306,10 +313,11 @@
       <div class="container closing-inner">
         <div>
           <h2>Turn an encrypted thread into a clean, verifiable record.</h2>
-          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+          <p>Install ThreadVault free in Chrome or Microsoft Edge and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
         </div>
         <div class="hero-cta-row" style="margin-top: 0;">
           <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
           <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
         </div>
       </div>

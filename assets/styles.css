@@ -912,6 +912,12 @@ img {
   background: linear-gradient(180deg, var(--ice-tint) 0%, var(--snow) 128px);
 }
 
+.plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .plan-top {
   display: flex;
   align-items: baseline;
@@ -2033,6 +2039,13 @@ img {
   flex-shrink: 0;
 }
 
+.fixer-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 @media (max-width: 980px) {
   .header-inner {
     gap: 14px;
@@ -2079,6 +2092,9 @@ img {
     align-items: flex-start;
   }
   .fixer-result-cta .btn {
+    width: 100%;
+  }
+  .fixer-result-actions {
     width: 100%;
   }
   .guide-cta-actions {

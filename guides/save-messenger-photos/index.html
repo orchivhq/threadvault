@@ -34,7 +34,7 @@
         "description": "Save Facebook Messenger photos before temporary links expire and embed the image files in a PDF, offline HTML archive, or SHA-256 Evidence Bundle ZIP.",
         "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
         "datePublished": "2026-12-24",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-25",
         "inLanguage": "en",
         "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
         "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
@@ -54,7 +54,7 @@
             "@type": "HowToStep",
             "position": 1,
             "name": "Capture photos from an open chat",
-            "text": "Open the conversation on facebook.com/messages in desktop Chrome and open the ThreadVault popup. Keep Save photos and media locally checked, play any voice note or video you need captured, then click Capture This Chat and keep the tab visible."
+            "text": "Open the conversation on facebook.com/messages in desktop Chrome or Microsoft Edge and open the ThreadVault popup. Keep Save photos and media locally checked, play any voice note or video you need captured, then click Capture This Chat and keep the tab visible."
           },
           {
             "@type": "HowToStep",
@@ -95,10 +95,16 @@
         "@id": "https://orchivhq.github.io/threadvault/#software",
         "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Google Chrome (Desktop)",
+        "operatingSystem": "Google Chrome (Desktop), Microsoft Edge (Desktop)",
+        "browserRequirements": "Requires Google Chrome or Microsoft Edge on desktop",
+        "softwareVersion": "1.1.2",
         "url": "https://orchivhq.github.io/threadvault/",
         "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
-        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+          "https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo"
+        ],
+        "description": "Local-only browser extension for Chrome and Microsoft Edge that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
         "offers": [
           {
             "@type": "Offer",
@@ -166,7 +172,7 @@
         <p>Photos and attachments in Facebook™ Messenger point to temporary Facebook links. Once those links stop working, a transcript with empty image boxes is incomplete. ThreadVault saves the image files locally and embeds them in your export so the record still shows what was sent.</p>
         <div class="doc-meta-line">
           <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Media saved on your device</span>
-          <span>Updated December 24, 2026</span>
+          <span>Updated December 25, 2026</span>
         </div>
       </div>
     </section>
@@ -217,7 +223,7 @@
                 </tr>
                 <tr>
                   <th scope="row">Setup</th>
-                  <td>Keep <strong>Save photos &amp; media locally</strong> checked in the ThreadVault popup. Chrome may ask for permission to read images from Facebook's photo hosts the first time you save media.</td>
+                  <td>Keep <strong>Save photos &amp; media locally</strong> checked in the ThreadVault popup. Your browser may ask for permission to read images from Facebook's photo hosts the first time you save media.</td>
                   <td>Drop the Meta ZIP or JSON into Studio with <strong>Import Meta Backup</strong>. No website permission is requested for offline imports.</td>
                 </tr>
                 <tr>
@@ -268,7 +274,7 @@
           <ol class="guide-steps">
             <li>
               <strong>Capture photos from an open chat.</strong>
-              Open the conversation on <span class="code-inline">facebook.com/messages</span> in desktop Chrome and open the ThreadVault popup. Keep <strong>Save photos &amp; media locally</strong> checked, play any voice note or video you need captured, then click <strong>Capture This Chat</strong> and keep the tab visible.
+              Open the conversation on <span class="code-inline">facebook.com/messages</span> in desktop Chrome or Microsoft Edge and open the ThreadVault popup. Keep <strong>Save photos &amp; media locally</strong> checked, play any voice note or video you need captured, then click <strong>Capture This Chat</strong> and keep the tab visible.
             </li>
             <li>
               <strong>Import a Meta backup for archive media.</strong>
@@ -295,14 +301,15 @@
             </div>
             <div class="guide-cta-actions">
               <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+              <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
               <a class="btn btn-secondary" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
             </div>
           </div>
         </section>
 
         <section id="media-privacy">
-          <h2>Media stays in your local Chrome profile and exports stay on your device</h2>
-          <p>Live capture reads media inside your browser and keeps the files in your local Chrome profile so the export can embed them after Facebook's link stops working. Importing a Meta backup parses the files you drop into Studio in browser memory. Neither path uploads photos to a ThreadVault server.</p>
+          <h2>Media stays in your local browser profile and exports stay on your device</h2>
+          <p>Live capture reads media inside your browser and keeps the files in your local browser profile so the export can embed them after Facebook's link stops working. Importing a Meta backup parses the files you drop into Studio in browser memory. Neither path uploads photos to a ThreadVault server.</p>
           <p>You can delete individual captured conversations with the trash icon in Studio or remove all locally stored chats with <strong>Clear Vault</strong>. Files you exported to your own computer remain wherever you saved them. Read the <a href="../../privacy/">Privacy Policy</a> for the full permission list.</p>
         </section>
 
@@ -323,10 +330,11 @@
       <div class="container closing-inner">
         <div>
           <h2>Keep the photos with the conversation they belong to.</h2>
-          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+          <p>Install ThreadVault free in Chrome or Microsoft Edge and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
         </div>
         <div class="hero-cta-row" style="margin-top: 0;">
           <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
           <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
         </div>
       </div>

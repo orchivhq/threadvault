@@ -34,7 +34,7 @@
         "description": "Prepare a chronological Facebook Messenger transcript for court with full sender names, page numbers, timestamp precision, and a SHA-256 verification record.",
         "image": "https://orchivhq.github.io/threadvault/assets/img/og-card.png",
         "datePublished": "2026-12-24",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-25",
         "inLanguage": "en",
         "author": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
         "publisher": { "@id": "https://orchivhq.github.io/threadvault/#organization" },
@@ -78,7 +78,7 @@
             "@type": "HowToStep",
             "position": 5,
             "name": "Export and check the printout",
-            "text": "Choose Export PDF for direct multi-volume files with continuous Bates IDs, or Print PDF for color emojis, non-Latin scripts, repeating page numbers, and Chrome's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages."
+            "text": "Choose Export PDF for direct multi-volume files with continuous Bates IDs, or Print PDF for color emojis, non-Latin scripts, repeating page numbers, and your browser's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages."
           },
           {
             "@type": "HowToStep",
@@ -101,10 +101,16 @@
         "@id": "https://orchivhq.github.io/threadvault/#software",
         "name": "ThreadVault: Export Chats & Messages to PDF for Facebook™",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Google Chrome (Desktop)",
+        "operatingSystem": "Google Chrome (Desktop), Microsoft Edge (Desktop)",
+        "browserRequirements": "Requires Google Chrome or Microsoft Edge on desktop",
+        "softwareVersion": "1.1.2",
         "url": "https://orchivhq.github.io/threadvault/",
         "installUrl": "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
-        "description": "Local-only Chrome extension that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg",
+          "https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo"
+        ],
+        "description": "Local-only browser extension for Chrome and Microsoft Edge that exports live encrypted Facebook Messenger chats and official Meta backup ZIPs to court-ready PDF, Print PDF, offline HTML, CSV, JSON, and SHA-256 Evidence Bundles.",
         "offers": [
           {
             "@type": "Offer",
@@ -171,8 +177,8 @@
         <h1>Print Facebook messages for court</h1>
         <p>Build a chronological printout with full sender names, honest timestamps, page numbers, and a SHA-256 verification record. This guide covers formatting and record keeping, not legal advice.</p>
         <div class="doc-meta-line">
-          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Runs locally in Chrome</span>
-          <span>Updated December 24, 2026</span>
+          <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>Runs locally in Chrome or Microsoft Edge</span>
+          <span>Updated December 25, 2026</span>
         </div>
       </div>
     </section>
@@ -313,7 +319,7 @@
             </li>
             <li>
               <strong>Export and check the printout.</strong>
-              Choose <strong>Export PDF</strong> for direct multi-volume files that split at 1,500 messages per volume with continuous Bates IDs. Choose <strong>Print PDF</strong> for color emojis, Chinese, Japanese, Korean, Arabic, Hebrew, right-to-left scripts, and repeating page numbers using Chrome's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages.
+              Choose <strong>Export PDF</strong> for direct multi-volume files that split at 1,500 messages per volume with continuous Bates IDs. Choose <strong>Print PDF</strong> for color emojis, Chinese, Japanese, Korean, Arabic, Hebrew, right-to-left scripts, and repeating page numbers using your browser's native print layout. Check the cover page, timestamps, sender names, page headers, numbering, and SHA-256 footer for missing pages.
             </li>
             <li>
               <strong>Package and verify the exhibit.</strong>
@@ -328,6 +334,7 @@
             </div>
             <div class="guide-cta-actions">
               <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+              <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
               <a class="btn btn-secondary" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
             </div>
           </div>
@@ -364,10 +371,11 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
       <div class="container closing-inner">
         <div>
           <h2>Turn your Messenger history into a clean, verifiable exhibit.</h2>
-          <p>Install ThreadVault free in Chrome and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
+          <p>Install ThreadVault free in Chrome or Microsoft Edge and preview every message. Free exports cover up to 50 messages per export; Pro is a $19 one-time key for full history.</p>
         </div>
         <div class="hero-cta-row" style="margin-top: 0;">
           <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+          <a class="btn btn-on-dark btn-lg" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
           <a class="btn btn-on-dark btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
         </div>
       </div>
