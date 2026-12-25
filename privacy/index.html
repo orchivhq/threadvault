@@ -8,6 +8,18 @@
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/privacy/" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../assets/img/icon-128.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy Policy &amp; Browser Permissions | ThreadVault" />
+  <meta property="og:description" content="ThreadVault runs 100% locally inside your browser (Microsoft Edge and Google Chrome). We do not collect, store on external servers, sell, or transmit your Facebook Messenger conversations, media, or credentials." />
+  <meta property="og:url" content="https://orchivhq.github.io/threadvault/privacy/" />
+  <meta property="og:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy &amp; Browser Permissions | ThreadVault" />
+  <meta name="twitter:description" content="ThreadVault runs 100% locally inside your browser (Microsoft Edge and Google Chrome). We do not collect, store on external servers, sell, or transmit your Facebook Messenger conversations, media, or credentials." />
+  <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="../assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -35,7 +47,7 @@
         <span class="brand-wordmark">ThreadVault</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
         <a href="../#capture-modes">Capture Modes</a>
         <a href="../#formats">Export Formats</a>
         <a href="../#pricing">Pricing</a>
@@ -45,7 +57,15 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn btn-primary btn-sm header-install-btn" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
   </header>
@@ -153,7 +173,7 @@
 
         <section id="contact">
           <h2>7. Contact</h2>
-          <p>For privacy questions or support requests, open an issue at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a> or consult the <a href="../help/">Help Center</a>.</p>
+          <p>For product bugs or public privacy questions, open an issue at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a> or consult the <a href="../help/">Help Center</a>. Pro buyers can also reply privately to their Gumroad receipt email for billing or license questions.</p>
           <p style="color: var(--slate); font-size: 0.875rem; margin-top: 24px;">
             Not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc. Facebook™ and Messenger™ are trademarks of Meta Platforms, Inc.
           </p>
@@ -204,5 +224,7 @@
       </p>
     </div>
   </footer>
+
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

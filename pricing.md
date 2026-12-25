@@ -4,6 +4,8 @@ Last updated: December 25, 2026
 Product: ThreadVault: Export Chats & Messages to PDF for Facebook™ (Chrome and Microsoft Edge Extension)
 Website: https://orchivhq.github.io/threadvault/
 Checkout: https://threadvault.gumroad.com/l/License?wanted=true
+Sample output: https://orchivhq.github.io/threadvault/assets/sample-exhibit-a.pdf (42-message Exhibit A PDF)
+Support: Reply directly to your Gumroad receipt email for private billing or license-key help. For zero-PII product bug reports, open an issue at https://github.com/orchivhq/threadvault-support/issues
 
 ## Free Preview
 - Price: $0 USD (no account, no card required)

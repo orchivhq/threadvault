@@ -8,6 +8,18 @@
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Print Facebook™ Messages for Court | ThreadVault" />
+  <meta property="og:description" content="Prepare a chronological Facebook Messenger transcript for court with full sender names, page numbers, timestamp precision, and a SHA-256 verification record." />
+  <meta property="og:url" content="https://orchivhq.github.io/threadvault/guides/print-facebook-messages-for-court/" />
+  <meta property="og:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Print Facebook™ Messages for Court | ThreadVault" />
+  <meta name="twitter:description" content="Prepare a chronological Facebook Messenger transcript for court with full sender names, page numbers, timestamp precision, and a SHA-256 verification record." />
+  <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="../../assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -149,7 +161,7 @@
         <span class="brand-wordmark">ThreadVault</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
         <a href="../../#capture-modes">Capture Modes</a>
         <a href="../../#formats">Export Formats</a>
         <a href="../../#pricing">Pricing</a>
@@ -159,7 +171,15 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn btn-primary btn-sm header-install-btn" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
   </header>
@@ -330,7 +350,7 @@
           <div class="guide-cta-box">
             <div>
               <h3>Test the exhibit layout before your filing deadline.</h3>
-              <p>Preview every message in Studio free and export up to 50 messages per export to check the cover page, headers, and numbering. Pro is a $19 one-time key for full-length exhibits.</p>
+              <p>Preview every message in Studio free and export up to 50 messages per export to check the cover page, headers, and numbering. Pro is a $19 one-time key for full-length exhibits. <a href="../../assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit A PDF</a></p>
             </div>
             <div class="guide-cta-actions">
               <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
@@ -345,7 +365,7 @@
           <p>The Evidence Bundle ZIP includes <span class="code-inline">SHA256SUMS.txt</span>, a standard checksum manifest for the files in the bundle, alongside <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>. The PDF cover page carries a SHA-256 fingerprint as well. Any recipient can confirm that the files they received match the files ThreadVault exported.</p>
           <pre class="code-block">cd /path/to/unzipped-evidence-bundle
 shasum -a 256 -c SHA256SUMS.txt</pre>
-          <p>Every unaltered file prints <span class="code-inline">OK</span>. The <a href="../../help/#verify-sha256">Help Center</a> includes the equivalent Windows PowerShell command.</p>
+          <p>Every unaltered file prints <span class="code-inline">OK</span>. Check the <a href="../../help/#verify-sha256">Windows PowerShell verification guide</a> for the equivalent command.</p>
           <p>A checksum confirms the exported files have not changed since export. Authenticity and completeness depend on the original Meta archive and how you obtained it. Keep that archive, note when and how you downloaded it, and ask your attorney how to authenticate the exhibit in your case.</p>
         </section>
 
@@ -411,5 +431,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
       </p>
     </div>
   </footer>
+
+  <script src="../../assets/app.js" defer></script>
 </body>
 </html>

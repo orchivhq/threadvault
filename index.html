@@ -21,6 +21,7 @@
   <meta name="twitter:description" content="100% local in Chrome or Microsoft Edge. Preview every message free, export up to 50 messages free, or unlock full history once for $19." />
   <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
 
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="./assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -97,7 +98,7 @@
         <span class="brand-wordmark">ThreadVault</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
         <a href="#capture-modes">Capture Modes</a>
         <a href="#formats">Export Formats</a>
         <a href="#pricing">Pricing</a>
@@ -107,7 +108,15 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn btn-primary btn-sm header-install-btn" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
   </header>
@@ -121,29 +130,44 @@
             ThreadVault is a local browser extension for Chrome and Microsoft Edge that turns live Facebook™ Messenger conversations and official Meta backup ZIPs into clean, Bates-numbered PDFs, searchable offline HTML, spreadsheets, and SHA-256 verified Evidence Bundles right on your computer.
           </p>
 
+          <div class="mobile-handoff" role="note">
+            <p class="mobile-handoff-title">Runs on desktop Chrome or Microsoft Edge</p>
+            <p class="mobile-handoff-desc">Browsing on your phone? Copy the link for your computer, or repair broken Facebook JSON emojis right in this mobile browser.</p>
+            <div class="mobile-handoff-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-copy-page-link="https://orchivhq.github.io/threadvault/">Copy link for desktop</button>
+              <a class="btn btn-secondary btn-sm" href="./guides/fix-facebook-json-emojis/">Open mobile Emoji Fixer</a>
+            </div>
+            <span class="sr-only" role="status" aria-live="polite" data-copy-page-status></span>
+          </div>
+
           <div class="hero-cta-row">
             <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
             <a class="btn btn-secondary btn-lg" href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Add to Edge (Free)</a>
-            <a class="btn btn-secondary btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+          </div>
+
+          <div class="hero-sub-actions">
+            <a class="hero-sub-link" href="./assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit PDF</a>
+            <span aria-hidden="true">·</span>
+            <a class="hero-sub-link" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
           </div>
 
           <div class="hero-proof">
-            <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% local in Chrome or Microsoft Edge</span>
-            <span>Preview every message free</span>
-            <span>50 messages free per export</span>
+            <span class="local-truth"><span class="status-dot" aria-hidden="true"></span>100% local in Chrome &amp; Edge</span>
+            <span>Preview full chat free</span>
+            <span>50-msg free export</span>
           </div>
         </div>
 
-        <div class="specimen-shell" aria-label="Interactive ThreadVault export preview">
+        <div class="specimen-shell">
           <div class="specimen-inner">
           <div class="specimen-tabs" role="tablist" aria-label="Inspect ThreadVault output">
-            <button type="button" class="spec-tab" role="tab" aria-selected="true" data-specimen-tab="pdf">Exhibit PDF</button>
-            <button type="button" class="spec-tab" role="tab" aria-selected="false" data-specimen-tab="live">Live Encrypted Chat</button>
-            <button type="button" class="spec-tab" role="tab" aria-selected="false" data-specimen-tab="bundle">SHA-256 ZIP Bundle</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-pdf" aria-selected="true" aria-controls="panel-pdf" tabindex="0" data-specimen-tab="pdf">Exhibit PDF</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-live" aria-selected="false" aria-controls="panel-live" tabindex="-1" data-specimen-tab="live">Live Encrypted Chat</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-bundle" aria-selected="false" aria-controls="panel-bundle" tabindex="-1" data-specimen-tab="bundle">SHA-256 ZIP Bundle</button>
           </div>
 
           <div class="specimen-stage" data-specimen-stage>
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="pdf">
+            <div class="specimen-panel" role="tabpanel" id="panel-pdf" aria-labelledby="tab-pdf" data-specimen-panel="pdf">
               <div class="exhibit-bar"></div>
               <div class="exhibit-head">
                 <div>
@@ -168,8 +192,8 @@
                     <span>Oct 12, 2026, 9:15 AM</span>
                   </div>
                   <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star>Star</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
+                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star data-msg-id="MSG-0001" aria-label="Star MSG-0001">Star</button>
+                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact data-msg-id="MSG-0001" aria-label="Redact MSG-0001">Redact</button>
                   </div>
                 </div>
                 <div class="msg-sender other">Landlord A</div>
@@ -184,8 +208,8 @@
                     <span>Oct 12, 2026, 9:24 AM</span>
                   </div>
                   <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="true" data-demo-star>Starred</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
+                    <button type="button" class="curate-btn" aria-pressed="true" data-demo-star data-msg-id="MSG-0002" aria-label="Starred MSG-0002">Starred</button>
+                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact data-msg-id="MSG-0002" aria-label="Redact MSG-0002">Redact</button>
                   </div>
                 </div>
                 <div class="msg-sender">Alex Rivera (You)</div>
@@ -206,8 +230,8 @@
                     <span>Oct 12, 2026, 9:33 AM</span>
                   </div>
                   <div class="curate-actions">
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star>Star</button>
-                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact>Redact</button>
+                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-star data-msg-id="MSG-0003" aria-label="Star MSG-0003">Star</button>
+                    <button type="button" class="curate-btn" aria-pressed="false" data-demo-redact data-msg-id="MSG-0003" aria-label="Redact MSG-0003">Redact</button>
                   </div>
                 </div>
                 <div class="msg-sender other">Landlord A</div>
@@ -220,9 +244,9 @@
               </div>
             </div>
 
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="live" hidden>
+            <div class="specimen-panel" role="tabpanel" id="panel-live" aria-labelledby="tab-live" data-specimen-panel="live" hidden>
               <div class="live-mock-bar">
-                <strong>Elena Vance</strong>
+                <strong>Jordan Miller</strong>
                 <span class="e2ee-pill">
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   End-to-end encrypted
@@ -242,7 +266,7 @@
               </div>
             </div>
 
-            <div class="specimen-panel" role="tabpanel" data-specimen-panel="bundle" hidden>
+            <div class="specimen-panel" role="tabpanel" id="panel-bundle" aria-labelledby="tab-bundle" data-specimen-panel="bundle" hidden>
               <div class="exhibit-head">
                 <div>
                   <div class="exhibit-title mono">Apt_4B_Evidence_Bundle.zip</div>
@@ -372,7 +396,7 @@
         <div class="formats-list">
           <div class="format-row">
             <div class="format-name">PDF Transcript <span class="mono format-ext">.pdf</span></div>
-            <p class="format-desc">Formatted legal cover page, running exhibit headers, continuous Bates numbers (<span class="mono">MSG-0001</span>), quoted reply context, inline photos, and SHA-256 footer. Automatically splits into volumes at 1,500 messages.</p>
+            <p class="format-desc">Formatted legal cover page, running exhibit headers, continuous Bates numbers (<span class="mono">MSG-0001</span>), quoted reply context, inline photos, and SHA-256 footer. Automatically splits into volumes at 1,500 messages. <a href="./assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit A PDF</a>.</p>
             <div class="format-best">Court filings &amp; attorney packets</div>
           </div>
 
@@ -489,7 +513,22 @@
                 <span>Instant license key delivery via Gumroad; continues working offline once activated</span>
               </li>
             </ul>
-            <a class="btn btn-primary btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key — $19 Once</a>
+            <a class="btn btn-primary btn-lg" href="https://threadvault.gumroad.com/l/License?wanted=true" target="_blank" rel="noopener">Get Pro Key ($19 once)</a>
+          </div>
+        </div>
+
+        <div class="pricing-proof-bar">
+          <div class="pricing-proof-item">
+            <strong>Inspect real output first</strong>
+            <p><a href="./assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit A PDF (42 messages)</a>, or test your own chat in Studio and export up to 50 messages free before paying $19.</p>
+          </div>
+          <div class="pricing-proof-item">
+            <strong>Private billing &amp; license help</strong>
+            <p>Gumroad emails your receipt and license key immediately after purchase. Reply directly to that receipt email for private billing or key-activation help instead of posting private details on GitHub.</p>
+          </div>
+          <div class="pricing-proof-item">
+            <strong>Official store listings</strong>
+            <p>Install directly from the <a href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/cjjmkdgdmlmcboefecmhkcphicljofjo" target="_blank" rel="noopener">Microsoft Edge Add-ons</a>.</p>
           </div>
         </div>
 

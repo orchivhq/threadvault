@@ -8,6 +8,18 @@
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/help/" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../assets/img/icon-128.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Help Center &amp; User Guide — ThreadVault" />
+  <meta property="og:description" content="Step-by-step guides for capturing encrypted Facebook Messenger chats, importing official Meta backup ZIPs, preparing court-ready PDF exhibits, and verifying SHA-256 bundles." />
+  <meta property="og:url" content="https://orchivhq.github.io/threadvault/help/" />
+  <meta property="og:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Help Center &amp; User Guide — ThreadVault" />
+  <meta name="twitter:description" content="Step-by-step guides for capturing encrypted Facebook Messenger chats, importing official Meta backup ZIPs, preparing court-ready PDF exhibits, and verifying SHA-256 bundles." />
+  <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="../assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -35,7 +47,7 @@
         <span class="brand-wordmark">ThreadVault</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
         <a href="../#capture-modes">Capture Modes</a>
         <a href="../#formats">Export Formats</a>
         <a href="../#pricing">Pricing</a>
@@ -45,7 +57,15 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn btn-primary btn-sm header-install-btn" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
   </header>
@@ -81,8 +101,16 @@
       </aside>
 
       <article class="doc-article">
-        <div class="callout-ice" style="margin-top: 0;">
-          <strong>Focused walkthroughs live in the <a href="../guides/">Guides hub</a>.</strong> Read the single-topic guides for <a href="../guides/export-messenger-to-pdf/">exporting chats to PDF</a>, <a href="../guides/print-facebook-messages-for-court/">printing court exhibits</a>, <a href="../guides/convert-facebook-json-to-pdf/">converting message_1.json</a>, <a href="../guides/fix-facebook-json-emojis/">fixing broken emojis</a> with a free browser tool, <a href="../guides/export-encrypted-messenger-chats/">encrypted chats</a>, and <a href="../guides/save-messenger-photos/">saving photos before links expire</a>.
+        <div class="callout-ice callout-guides" style="margin-top: 0;">
+          <p class="callout-guides-head"><strong>Focused walkthroughs live in the <a href="../guides/">Guides hub</a>:</strong></p>
+          <ul class="callout-guide-list">
+            <li><a href="../guides/export-messenger-to-pdf/">Exporting chats to PDF</a></li>
+            <li><a href="../guides/print-facebook-messages-for-court/">Printing court exhibits</a></li>
+            <li><a href="../guides/convert-facebook-json-to-pdf/">Converting message_1.json</a></li>
+            <li><a href="../guides/fix-facebook-json-emojis/">Fixing broken emojis (free tool)</a></li>
+            <li><a href="../guides/export-encrypted-messenger-chats/">Exporting encrypted chats</a></li>
+            <li><a href="../guides/save-messenger-photos/">Saving photos before links expire</a></li>
+          </ul>
         </div>
 
         <section id="live-capture">
@@ -101,7 +129,7 @@
           </div>
 
           <figure style="margin: 24px 0 0;">
-            <img src="../assets/img/live-capture.png" alt="ThreadVault browser toolbar popup ready to capture a live encrypted Facebook Messenger chat" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+            <img src="../assets/img/live-capture.png" alt="ThreadVault browser toolbar popup ready to capture a live encrypted Facebook Messenger chat" width="1280" height="800" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
           </figure>
         </section>
 
@@ -118,7 +146,7 @@
           <p>ThreadVault repairs Meta's garbled UTF-8 emojis and accented letters automatically, reverses Meta's newest-first JSON arrays into clean chronological order, merges split parts (<span class="code-inline">message_1.json</span>, <span class="code-inline">message_2.json</span>, encrypted storage), and removes duplicates locally in your browser.</p>
 
           <figure style="margin: 24px 0 0;">
-            <img src="../assets/img/meta-backup.png" alt="Raw garbled Meta JSON backup converted cleanly into readable repaired transcript in ThreadVault" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+            <img src="../assets/img/meta-backup.png" alt="Raw garbled Meta JSON backup converted cleanly into readable repaired transcript in ThreadVault" width="1280" height="800" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
           </figure>
         </section>
 
@@ -131,6 +159,7 @@
             <li><strong>Set an Exhibit Label and Case Title:</strong> Open <strong>Settings</strong> in the top-right bar to customize the cover page title (for example, <span class="code-inline">EXHIBIT A</span>) and choose whether to include reactions, reply quotes, or timestamps.</li>
             <li><strong>Export PDF vs. Print PDF:</strong> Use <strong>Export PDF</strong> for fast direct multi-volume PDF downloads (auto-splits at 1,500 messages per volume with continuous Bates IDs). Use <strong>Print PDF</strong> when your chat contains color emojis, Chinese/Japanese/Korean characters, Arabic, Hebrew, or other right-to-left scripts so your browser renders native system fonts with repeating exhibit headers.</li>
           </ul>
+          <p>Want to inspect the finished layout before capturing your own chat? <a href="../assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit A PDF</a> (42 messages).</p>
         </section>
 
         <section id="verify-sha256">
@@ -150,7 +179,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
 }</pre>
 
           <figure style="margin: 24px 0 0;">
-            <img src="../assets/img/evidence-bundle.png" alt="Evidence Bundle ZIP contents, exported court cover page, and verified shasum terminal check" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
+            <img src="../assets/img/evidence-bundle.png" alt="Evidence Bundle ZIP contents, exported court cover page, and verified shasum terminal check" width="1280" height="800" style="border-radius: 8px; border: 1px solid var(--frame);" loading="lazy" />
           </figure>
         </section>
 
@@ -180,7 +209,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
           <p>ThreadVault stores captured chats strictly inside your own browser profile. Delete individual conversations using the trash icon in Studio's left rail, or erase everything at once using <strong>Clear Vault</strong> (or by uninstalling the extension).</p>
 
           <div class="callout-emerald">
-            <strong>Need help or spotted a Messenger layout change?</strong> Click <strong>Report Issue</strong> inside ThreadVault Popup or Studio to copy a <strong>zero-PII diagnostic summary</strong> (personal text, names, chat IDs, and images are automatically scrubbed), then paste it into our public issue tracker at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a>.
+            <strong>Need help or spotted a Messenger layout change?</strong> For product bugs, click <strong>Report Issue</strong> inside ThreadVault Popup or Studio to copy a <strong>zero-PII diagnostic summary</strong> (personal text, names, chat IDs, and images are automatically scrubbed), then paste it into our public issue tracker at <a href="https://github.com/orchivhq/threadvault-support/issues" target="_blank" rel="noopener">github.com/orchivhq/threadvault-support/issues</a>. For private billing or license-key questions, reply directly to your Gumroad receipt email so you do not post personal details publicly.
           </div>
         </section>
       </article>
@@ -229,5 +258,7 @@ shasum -a 256 -c SHA256SUMS.txt</pre>
       </p>
     </div>
   </footer>
+
+  <script src="../assets/app.js" defer></script>
 </body>
 </html>

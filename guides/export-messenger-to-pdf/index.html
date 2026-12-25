@@ -8,6 +8,18 @@
   <link rel="canonical" href="https://orchivhq.github.io/threadvault/guides/export-messenger-to-pdf/" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
   <link rel="icon" type="image/png" href="../../assets/img/icon-128.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Export a Facebook™ Messenger Chat to PDF | ThreadVault" />
+  <meta property="og:description" content="Export a Facebook Messenger chat to PDF from a live conversation or Meta backup. Timestamps, photos, sender names, and Bates IDs stay local in Chrome or Microsoft Edge." />
+  <meta property="og:url" content="https://orchivhq.github.io/threadvault/guides/export-messenger-to-pdf/" />
+  <meta property="og:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Export a Facebook™ Messenger Chat to PDF | ThreadVault" />
+  <meta name="twitter:description" content="Export a Facebook Messenger chat to PDF from a live conversation or Meta backup. Timestamps, photos, sender names, and Bates IDs stay local in Chrome or Microsoft Edge." />
+  <meta name="twitter:image" content="https://orchivhq.github.io/threadvault/assets/img/og-card.png" />
+
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="../../assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -143,7 +155,7 @@
         <span class="brand-wordmark">ThreadVault</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
         <a href="../../#capture-modes">Capture Modes</a>
         <a href="../../#formats">Export Formats</a>
         <a href="../../#pricing">Pricing</a>
@@ -153,7 +165,15 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn btn-primary btn-sm header-install-btn" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
   </header>
@@ -234,7 +254,7 @@
             </table>
           </div>
           <div class="callout-ice">
-            <strong>Choose the source by what you need to keep:</strong> for a court exhibit or a long family archive, download the official Meta backup first. For a conversation already open in front of you, live capture gets a PDF in fewer steps. The <a href="../../help/#meta-backup">Help Center</a> lists the Meta export menus in detail.
+            <strong>Choose the source by what you need to keep:</strong> for a court exhibit or a long family archive, download the official Meta backup first. For a conversation already open in front of you, live capture gets a PDF in fewer steps. The <a href="../../help/#meta-backup">Meta backup export steps</a> list the exact menus.
           </div>
         </section>
 
@@ -266,7 +286,7 @@
           <div class="guide-cta-box">
             <div>
               <h3>Preview every message free and export up to 50 messages.</h3>
-              <p>Test the PDF layout on your own chat before paying. ThreadVault Pro is a $19 one-time key for full-length exports with no preview footer.</p>
+              <p>Test the PDF layout on your own chat before paying. ThreadVault Pro is a $19 one-time key for full-length exports with no preview footer. <a href="../../assets/sample-exhibit-a.pdf" target="_blank" rel="noopener">Download sample Exhibit A PDF</a></p>
             </div>
             <div class="guide-cta-actions">
               <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fkinofghecfpdgcfanoeigefpnfimmmg" target="_blank" rel="noopener">Add to Chrome (Free)</a>
@@ -290,7 +310,7 @@
         <section id="multi-volume">
           <h2>Long chats split into volumes with continuous Bates IDs</h2>
           <p>ThreadVault handles conversations with 10,000+ messages. Direct PDF exports split at 1,500 messages per volume (Print PDF at 2,000) and continue the Bates numbering across volumes, so <span class="mono">MSG-1501</span> follows <span class="mono">MSG-1500</span> in the next file.</p>
-          <p>For a single handoff package, export the Evidence Bundle ZIP. It pairs the PDF volumes with the searchable offline HTML archive, CSV spreadsheet, structured JSON, original media files, <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>, and <span class="code-inline">SHA256SUMS.txt</span>. The <a href="../../help/#verify-sha256">Help Center</a> shows the macOS, Linux, and Windows verification commands.</p>
+          <p>For a single handoff package, export the Evidence Bundle ZIP. It pairs the PDF volumes with the searchable offline HTML archive, CSV spreadsheet, structured JSON, original media files, <span class="code-inline">00_VERIFICATION_CERTIFICATE.txt</span>, and <span class="code-inline">SHA256SUMS.txt</span>. The <a href="../../help/#verify-sha256">SHA-256 verification commands</a> cover macOS, Linux, and Windows.</p>
         </section>
 
         <section id="related">
@@ -350,5 +370,7 @@
       </p>
     </div>
   </footer>
+
+  <script src="../../assets/app.js" defer></script>
 </body>
 </html>
